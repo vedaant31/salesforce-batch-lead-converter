@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Batch Lead Converter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <h1>Lead Converter</h1>
+        <p>Trigger Dynamic Batch Conversion</p>
+        <div id="statusBadge" class="status-badge disconnected">Detecting Salesforce...</div>
+      </div>
+
+      <div class="form-group">
+        <label for="contactHandling">Existing Contacts</label>
+        <select id="contactHandling">
+          <option value="overwrite_blanks">Merge (Fill Blanks Only)</option>
+          <option value="overwrite_all">Merge (Overwrite All Fields)</option>
+          <option value="skip">Skip Conversion</option>
+          <option value="create_duplicate">Create Duplicate Contact</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="accountHandling">Existing Accounts</label>
+        <select id="accountHandling">
+          <option value="exact_name">Match on Exact Company Name</option>
+          <option value="fuzzy_name">Match on domain / keywords</option>
+          <option value="create_new">Always Create New Account</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="createOpportunity">Create Opportunity?</label>
+        <select id="createOpportunity">
+          <option value="false">No (Do Not Create)</option>
+          <option value="true">Yes</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="notifyEmail">Notify Upon Completion</label>
+        <input type="email" id="notifyEmail" placeholder="admin@example.com" />
+      </div>
+
+      <button id="runBtn" class="btn-primary" disabled>
+        <span>Run Batch Conversion</span>
+        <div class="loader"></div>
+      </button>
+
+      <div id="resultMessage" class="result-message"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

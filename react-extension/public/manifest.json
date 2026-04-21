@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Salesforce Batch Lead Converter",
+  "version": "1.0",
+  "description": "Configure and trigger Salesforce Lead Conversion batch jobs dynamically.",
+  "permissions": [
+    "activeTab",
+    "cookies",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.salesforce.com/*",
+    "*://*.force.com/*",
+    "*://*.salesforce-setup.com/*"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Convert Leads"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,501 @@
+FirstName,LastName,Company,Title,Street,City,State,PostalCode,Country,Phone,Email,LeadSource,Industry,Rating,AnnualRevenue,SICCode__c,ProductInterest__c,Primary__c,CurrentGenerators__c,NumberofLocations__c
+Linda,Thomas_U115,Umbrella Corp Unique 115,Director,123 Main St,Boston,IL,10001,USA,555-0188,linda.thomasu@umbrellacorpunique.com,Partner Referral,Finance,Hot,2144186,2768,GC5000 series,Yes,All,45
+Linda,Williams_D41,Duplicate Test Corp 41,VP,123 Main St,San Francisco,NY,10001,USA,555-0173,linda.williamsd@duplicatetestcorp.com,Purchased List,Technology,Hot,4544627,2768,GC5000 series,Yes,All,8
+John,Moore_MC24_4,MultiGrouping Company 24,Manager,123 Main St,Austin,FL,10001,USA,555-0185,john.mooremc@multigroupingcompany.com,Web,Education,Hot,2801261,2768,GC5000 series,Yes,All,21
+Thomas,Miller_MC26_4,MultiGrouping Company 26,Manager,123 Main St,Miami,MA,10001,USA,555-0136,thomas.millermc@multigroupingcompany.com,Purchased List,Agriculture,Hot,3297704,2768,GC5000 series,Yes,All,43
+Karen,Moore_U89,Cyberdyne Systems Unique 89,Director,123 Main St,Seattle,NY,10001,USA,555-0118,karen.mooreu@cyberdynesystemsunique.com,Partner Referral,Agriculture,Hot,3232071,2768,GC5000 series,Yes,All,14
+Jennifer,Taylor_MC12_4,MultiGrouping Company 12,Manager,123 Main St,New York,CA,10001,USA,555-0159,jennifer.taylormc@multigroupingcompany.com,Phone Inquiry,Energy,Hot,2814260,2768,GC5000 series,Yes,All,24
+Charles,Taylor_D37,Duplicate Test Corp 37,VP,123 Main St,New York,TX,10001,USA,555-0144,charles.taylord@duplicatetestcorp.com,Web,Finance,Hot,5256926,2768,GC5000 series,Yes,All,19
+Linda,Jackson_U17,Globex Unique 17,Director,123 Main St,San Francisco,MA,10001,USA,555-0186,linda.jacksonu@globexunique.com,Other,Technology,Hot,4218483,2768,GC5000 series,Yes,All,42
+Jennifer,Moore_D3,Duplicate Test Corp 3,VP,123 Main St,Chicago,CA,10001,USA,555-0158,jennifer.moored@duplicatetestcorp.com,Web,Manufacturing,Hot,5593146,2768,GC5000 series,Yes,All,26
+Jessica,Lopez_U39,Cyberdyne Systems Unique 39,Director,123 Main St,Denver,CA,10001,USA,555-0187,jessica.lopezu@cyberdynesystemsunique.com,Partner Referral,Healthcare,Hot,5330365,2768,GC5000 series,Yes,All,27
+John,Lopez_MC15_3,MultiGrouping Company 15,Manager,123 Main St,Boston,NY,10001,USA,555-0151,john.lopezmc@multigroupingcompany.com,Other,Agriculture,Hot,9065410,2768,GC5000 series,Yes,All,6
+Elizabeth,Jones_MC5_4,MultiGrouping Company 5,Manager,123 Main St,Boston,WA,10001,USA,555-0143,elizabeth.jonesmc@multigroupingcompany.com,Partner Referral,Finance,Hot,4453065,2768,GC5000 series,Yes,All,37
+Joseph,Smith_SC33,B&B Hardware No. 33,Specialist,123 Main St,Miami,CO,10001,USA,555-0134,joseph.smithsc@specialtest.com,Other,Energy,Hot,7127150,2768,GC5000 series,Yes,All,47
+Jennifer,Smith_D10,Duplicate Test Corp 10,VP,123 Main St,Seattle,FL,10001,USA,555-0173,jennifer.smithd@duplicatetestcorp.com,Other,Technology,Hot,6270581,2768,GC5000 series,Yes,All,50
+Linda,Brown_SC24,B&B Hardware No. 24,Specialist,123 Main St,New York,IL,10001,USA,555-0162,linda.brownsc@specialtest.com,Purchased List,Education,Hot,8092998,2768,GC5000 series,Yes,All,11
+VarJennifer,Jackson_EV21,Variation Corp 21,Title B,123 Main St,New York,CA,10001,USA,555-0132,fixed.variation21@variationcorp.com,Partner Referral,Agriculture,Hot,464239,2768,GC5000 series,Yes,All,12
+James,Wilson_U75,Cyberdyne Systems Unique 75,Director,123 Main St,Denver,CA,10001,USA,555-0110,james.wilsonu@cyberdynesystemsunique.com,Purchased List,Healthcare,Hot,4393782,2768,GC5000 series,Yes,All,25
+Joseph,Williams_EV6,Variation Corp 6,Title A,123 Main St,Miami,IL,10001,USA,555-0141,fixed.variation6@variationcorp.com,Phone Inquiry,Finance,Hot,8296705,2768,GC5000 series,Yes,All,44
+David,Taylor_MC21_2,MultiGrouping Company 21,Manager,123 Main St,New York,FL,10001,USA,555-0110,david.taylormc@multigroupingcompany.com,Partner Referral,Energy,Hot,8583992,2768,GC5000 series,Yes,All,7
+Patricia,Anderson_D16,Duplicate Test Corp 16,VP,123 Main St,San Francisco,TX,10001,USA,555-0112,patricia.andersond@duplicatetestcorp.com,Partner Referral,Energy,Hot,813455,2768,GC5000 series,Yes,All,21
+James,Lopez_MC1_1,MultiGrouping Company 1,Manager,123 Main St,Chicago,CO,10001,USA,555-0116,james.lopezmc@multigroupingcompany.com,Phone Inquiry,Manufacturing,Hot,2393207,2768,GC5000 series,Yes,All,11
+John,Hernandez_MC8_4,MultiGrouping Company 8,Manager,123 Main St,New York,NY,10001,USA,555-0152,john.hernandezmc@multigroupingcompany.com,Other,Healthcare,Hot,5779347,2768,GC5000 series,Yes,All,1
+Susan,Miller_MC28_5,MultiGrouping Company 28,Manager,123 Main St,Chicago,WA,10001,USA,555-0112,susan.millermc@multigroupingcompany.com,Phone Inquiry,Manufacturing,Hot,7040986,2768,GC5000 series,Yes,All,35
+Elizabeth,Smith_U97,Cyberdyne Systems Unique 97,Director,123 Main St,Miami,FL,10001,USA,555-0169,elizabeth.smithu@cyberdynesystemsunique.com,Purchased List,Healthcare,Hot,5481210,2768,GC5000 series,Yes,All,6
+John,Davis_U69,Pied Piper Unique 69,Director,123 Main St,Austin,MA,10001,USA,555-0119,john.davisu@piedpiperunique.com,Web,Manufacturing,Hot,1048468,2768,GC5000 series,Yes,All,28
+John,Gonzalez_U25,Initech Unique 25,Director,123 Main St,Boston,IL,10001,USA,555-0174,john.gonzalezu@initechunique.com,Web,Manufacturing,Hot,6768818,2768,GC5000 series,Yes,All,21
+Thomas,Jones_MC9_1,MultiGrouping Company 9,Manager,123 Main St,Seattle,NY,10001,USA,555-0158,thomas.jonesmc@multigroupingcompany.com,Web,Manufacturing,Hot,9074569,2768,GC5000 series,Yes,All,4
+Jennifer,Jones_D36,Duplicate Test Corp 36,VP,123 Main St,San Francisco,FL,10001,USA,555-0190,jennifer.jonesd@duplicatetestcorp.com,Other,Manufacturing,Hot,9041563,2768,GC5000 series,Yes,All,11
+Richard,Martin_U21,Cyberdyne Systems Unique 21,Director,123 Main St,San Francisco,FL,10001,USA,555-0158,richard.martinu@cyberdynesystemsunique.com,Other,Energy,Hot,9553451,2768,GC5000 series,Yes,All,20
+Charles,Rodriguez_SC2,B&B Hardware No. 2,Specialist,123 Main St,Seattle,CO,10001,USA,555-0126,charles.rodriguezsc@specialtest.com,Other,Healthcare,Hot,9820484,2768,GC5000 series,Yes,All,47
+Thomas,Davis_D23,Duplicate Test Corp 23,VP,123 Main St,San Francisco,TX,10001,USA,555-0166,thomas.davisd@duplicatetestcorp.com,Partner Referral,Healthcare,Hot,6623771,2768,GC5000 series,Yes,All,17
+Thomas,Brown_D18,Duplicate Test Corp 18,VP,123 Main St,Denver,MA,10001,USA,555-0153,thomas.brownd@duplicatetestcorp.com,Web,Energy,Hot,1242303,2768,GC5000 series,Yes,All,28
+VarJohn,Rodriguez_EV4,Variation Corp 4,Title B,123 Main St,San Francisco,CO,10001,USA,555-0163,fixed.variation4@variationcorp.com,Partner Referral,Technology,Hot,6654614,2768,GC5000 series,Yes,All,11
+John,Moore_U120,Acme Corp Unique 120,Director,123 Main St,Chicago,CA,10001,USA,555-0136,john.mooreu@acmecorpunique.com,Phone Inquiry,Energy,Hot,8920187,2768,GC5000 series,Yes,All,37
+Jessica,Lopez_U4,Stark Industries Unique 4,Director,123 Main St,Chicago,TX,10001,USA,555-0164,jessica.lopezu@starkindustriesunique.com,Purchased List,Education,Hot,5849712,2768,GC5000 series,Yes,All,38
+Linda,Hernandez_D8,Duplicate Test Corp 8,VP,123 Main St,Austin,TX,10001,USA,555-0122,linda.hernandezd@duplicatetestcorp.com,Partner Referral,Education,Hot,6516098,2768,GC5000 series,Yes,All,7
+Charles,Martinez_MC13_3,MultiGrouping Company 13,Manager,123 Main St,New York,TX,10001,USA,555-0119,charles.martinezmc@multigroupingcompany.com,Phone Inquiry,Technology,Hot,5150842,2768,GC5000 series,Yes,All,4
+John,Brown_U65,Globex Unique 65,Director,123 Main St,Miami,CO,10001,USA,555-0124,john.brownu@globexunique.com,Purchased List,Technology,Hot,3417747,2768,GC5000 series,Yes,All,18
+Thomas,Garcia_U79,Wayne Enterprises Unique 79,Director,123 Main St,Austin,IL,10001,USA,555-0157,thomas.garciau@wayneenterprisesunique.com,Partner Referral,Energy,Hot,6077654,2768,GC5000 series,Yes,All,42
+VarElizabeth,Anderson_EV22,Variation Corp 22,Title B,123 Main St,San Francisco,NY,10001,USA,555-0179,fixed.variation22@variationcorp.com,Partner Referral,Manufacturing,Hot,7913811,2768,GC5000 series,Yes,All,6
+John,Williams_MC3_3,MultiGrouping Company 3,Manager,123 Main St,San Francisco,NY,10001,USA,555-0115,john.williamsmc@multigroupingcompany.com,Phone Inquiry,Technology,Hot,3717383,2768,GC5000 series,Yes,All,3
+John,Miller_MC10_1,MultiGrouping Company 10,Manager,123 Main St,Miami,MA,10001,USA,555-0189,john.millermc@multigroupingcompany.com,Partner Referral,Finance,Hot,3394764,2768,GC5000 series,Yes,All,35
+John,Rodriguez_EV4,Variation Corp 4,Title A,123 Main St,Boston,CO,10001,USA,555-0178,fixed.variation4@variationcorp.com,Other,Technology,Hot,2411256,2768,GC5000 series,Yes,All,35
+Jennifer,Smith_D10,Duplicate Test Corp 10,VP,123 Main St,Seattle,FL,10001,USA,555-0173,jennifer.smithd@duplicatetestcorp.com,Other,Technology,Hot,6270581,2768,GC5000 series,Yes,All,50
+Elizabeth,Thomas_U111,Cyberdyne Systems Unique 111,Director,123 Main St,Miami,MA,10001,USA,555-0164,elizabeth.thomasu@cyberdynesystemsunique.com,Purchased List,Agriculture,Hot,8134000,2768,GC5000 series,Yes,All,20
+VarKaren,Thomas_EV17,Variation Corp 17,Title B,123 Main St,Boston,CO,10001,USA,555-0126,fixed.variation17@variationcorp.com,Phone Inquiry,Healthcare,Hot,6947716,2768,GC5000 series,Yes,All,14
+James,Hernandez_U130,Globex Unique 130,Director,123 Main St,Chicago,CA,10001,USA,555-0171,james.hernandezu@globexunique.com,Purchased List,Energy,Hot,1627530,2768,GC5000 series,Yes,All,22
+Elizabeth,Miller_MC23_5,MultiGrouping Company 23,Manager,123 Main St,Denver,CA,10001,USA,555-0120,elizabeth.millermc@multigroupingcompany.com,Other,Healthcare,Hot,4564470,2768,GC5000 series,Yes,All,42
+Susan,Martinez_U36,Initech Unique 36,Director,123 Main St,Seattle,MA,10001,USA,555-0116,susan.martinezu@initechunique.com,Purchased List,Technology,Hot,1756633,2768,GC5000 series,Yes,All,45
+James,Jackson_MC17_4,MultiGrouping Company 17,Manager,123 Main St,New York,WA,10001,USA,555-0122,james.jacksonmc@multigroupingcompany.com,Other,Agriculture,Hot,1546730,2768,GC5000 series,Yes,All,22
+Joseph,Moore_MC12_3,MultiGrouping Company 12,Manager,123 Main St,Miami,WA,10001,USA,555-0140,joseph.mooremc@multigroupingcompany.com,Partner Referral,Healthcare,Hot,7465930,2768,GC5000 series,Yes,All,4
+Elizabeth,Smith_MC9_2,MultiGrouping Company 9,Manager,123 Main St,Seattle,CA,10001,USA,555-0166,elizabeth.smithmc@multigroupingcompany.com,Purchased List,Healthcare,Hot,1786715,2768,GC5000 series,Yes,All,19
+Barbara,Jones_U140,Globex Unique 140,Director,123 Main St,Miami,CO,10001,USA,555-0110,barbara.jonesu@globexunique.com,Other,Manufacturing,Hot,5037797,2768,GC5000 series,Yes,All,35
+Charles,Garcia_SC5,Smith & Co. LLC No. 5,Specialist,123 Main St,San Francisco,FL,10001,USA,555-0161,charles.garciasc@specialtest.com,Partner Referral,Manufacturing,Hot,8036659,2768,GC5000 series,Yes,All,12
+Karen,Williams_D6,Duplicate Test Corp 6,VP,123 Main St,Austin,MA,10001,USA,555-0153,karen.williamsd@duplicatetestcorp.com,Purchased List,Finance,Hot,3102310,2768,GC5000 series,Yes,All,50
+John,Smith_MC24_5,MultiGrouping Company 24,Manager,123 Main St,Miami,CA,10001,USA,555-0178,john.smithmc@multigroupingcompany.com,Web,Education,Hot,7562149,2768,GC5000 series,Yes,All,42
+Charles,Hernandez_D47,Duplicate Test Corp 47,VP,123 Main St,New York,TX,10001,USA,555-0120,charles.hernandezd@duplicatetestcorp.com,Partner Referral,Healthcare,Hot,8171557,2768,GC5000 series,Yes,All,20
+Elizabeth,Anderson_U81,Pied Piper Unique 81,Director,123 Main St,Miami,IL,10001,USA,555-0193,elizabeth.andersonu@piedpiperunique.com,Other,Energy,Hot,9715292,2768,GC5000 series,Yes,All,30
+Richard,Anderson_D2,Duplicate Test Corp 2,VP,123 Main St,Miami,MA,10001,USA,555-0164,richard.andersond@duplicatetestcorp.com,Partner Referral,Manufacturing,Hot,4163533,2768,GC5000 series,Yes,All,8
+Jessica,Rodriguez_U105,Stark Industries Unique 105,Director,123 Main St,Miami,CA,10001,USA,555-0160,jessica.rodriguezu@starkindustriesunique.com,Web,Technology,Hot,1323925,2768,GC5000 series,Yes,All,34
+Karen,Wilson_U92,Umbrella Corp Unique 92,Director,123 Main St,Austin,IL,10001,USA,555-0153,karen.wilsonu@umbrellacorpunique.com,Web,Manufacturing,Hot,9132891,2768,GC5000 series,Yes,All,45
+Mary,Taylor_MC28_1,MultiGrouping Company 28,Manager,123 Main St,Miami,WA,10001,USA,555-0140,mary.taylormc@multigroupingcompany.com,Web,Manufacturing,Hot,1267880,2768,GC5000 series,Yes,All,5
+David,Taylor_MC27_1,MultiGrouping Company 27,Manager,123 Main St,San Francisco,MA,10001,USA,555-0159,david.taylormc@multigroupingcompany.com,Phone Inquiry,Healthcare,Hot,8706090,2768,GC5000 series,Yes,All,24
+Linda,Gonzalez_D20,Duplicate Test Corp 20,VP,123 Main St,Seattle,FL,10001,USA,555-0124,linda.gonzalezd@duplicatetestcorp.com,Other,Education,Hot,9536228,2768,GC5000 series,Yes,All,36
+Michael,Rodriguez_MC17_3,MultiGrouping Company 17,Manager,123 Main St,Chicago,NY,10001,USA,555-0166,michael.rodriguezmc@multigroupingcompany.com,Phone Inquiry,Agriculture,Hot,1119016,2768,GC5000 series,Yes,All,42
+Sarah,Martinez_SC19,Smith & Co. LLC No. 19,Specialist,123 Main St,Denver,NY,10001,USA,555-0170,sarah.martinezsc@specialtest.com,Phone Inquiry,Finance,Hot,1906206,2768,GC5000 series,Yes,All,19
+Susan,Jones_D9,Duplicate Test Corp 9,VP,123 Main St,Austin,CA,10001,USA,555-0120,susan.jonesd@duplicatetestcorp.com,Phone Inquiry,Energy,Hot,741364,2768,GC5000 series,Yes,All,2
+William,Miller_EV12,Variation Corp 12,Title A,123 Main St,Seattle,NY,10001,USA,555-0178,fixed.variation12@variationcorp.com,Partner Referral,Education,Hot,1990867,2768,GC5000 series,Yes,All,27
+Jennifer,Jackson_EV21,Variation Corp 21,Title A,123 Main St,Denver,CO,10001,USA,555-0122,fixed.variation21@variationcorp.com,Other,Manufacturing,Hot,2643344,2768,GC5000 series,Yes,All,39
+VarRichard,Hernandez_EV5,Variation Corp 5,Title B,123 Main St,Miami,IL,10001,USA,555-0116,fixed.variation5@variationcorp.com,Partner Referral,Education,Hot,6502033,2768,GC5000 series,Yes,All,46
+Linda,Miller_MC1_4,MultiGrouping Company 1,Manager,123 Main St,Miami,CA,10001,USA,555-0132,linda.millermc@multigroupingcompany.com,Purchased List,Energy,Hot,7912118,2768,GC5000 series,Yes,All,19
+Michael,Martin_MC17_1,MultiGrouping Company 17,Manager,123 Main St,Austin,MA,10001,USA,555-0110,michael.martinmc@multigroupingcompany.com,Partner Referral,Healthcare,Hot,7792311,2768,GC5000 series,Yes,All,18
+John,Brown_MC4_1,MultiGrouping Company 4,Manager,123 Main St,Denver,IL,10001,USA,555-0138,john.brownmc@multigroupingcompany.com,Other,Manufacturing,Hot,8378739,2768,GC5000 series,Yes,All,48
+Barbara,Smith_MC20_2,MultiGrouping Company 20,Manager,123 Main St,Denver,NY,10001,USA,555-0149,barbara.smithmc@multigroupingcompany.com,Partner Referral,Education,Hot,9136124,2768,GC5000 series,Yes,All,36
+Jessica,Garcia_MC16_2,MultiGrouping Company 16,Manager,123 Main St,New York,FL,10001,USA,555-0141,jessica.garciamc@multigroupingcompany.com,Purchased List,Manufacturing,Hot,7306879,2768,GC5000 series,Yes,All,8
+Charles,Moore_D35,Duplicate Test Corp 35,VP,123 Main St,San Francisco,NY,10001,USA,555-0142,charles.moored@duplicatetestcorp.com,Web,Education,Hot,1692374,2768,GC5000 series,Yes,All,10
+Susan,Brown_D26,Duplicate Test Corp 26,VP,123 Main St,Chicago,CA,10001,USA,555-0153,susan.brownd@duplicatetestcorp.com,Partner Referral,Finance,Hot,4831559,2768,GC5000 series,Yes,All,45
+Thomas,Hernandez_SC20,B&B Hardware No. 20,Specialist,123 Main St,Miami,CO,10001,USA,555-0171,thomas.hernandezsc@specialtest.com,Partner Referral,Healthcare,Hot,6761885,2768,GC5000 series,Yes,All,11
+VarElizabeth,Johnson_EV13,Variation Corp 13,Title B,123 Main St,New York,WA,10001,USA,555-0190,fixed.variation13@variationcorp.com,Phone Inquiry,Manufacturing,Hot,9473118,2768,GC5000 series,Yes,All,50
+Michael,Smith_U126,Stark Industries Unique 126,Director,123 Main St,New York,NY,10001,USA,555-0148,michael.smithu@starkindustriesunique.com,Other,Manufacturing,Hot,7970115,2768,GC5000 series,Yes,All,6
+David,Garcia_MC11_3,MultiGrouping Company 11,Manager,123 Main St,Chicago,FL,10001,USA,555-0199,david.garciamc@multigroupingcompany.com,Purchased List,Healthcare,Hot,1918380,2768,GC5000 series,Yes,All,18
+Robert,Martin_U59,Acme Corp Unique 59,Director,123 Main St,Miami,CA,10001,USA,555-0146,robert.martinu@acmecorpunique.com,Web,Technology,Hot,6040233,2768,GC5000 series,Yes,All,27
+James,Jones_MC1_5,MultiGrouping Company 1,Manager,123 Main St,Denver,IL,10001,USA,555-0189,james.jonesmc@multigroupingcompany.com,Partner Referral,Healthcare,Hot,3719505,2768,GC5000 series,Yes,All,37
+Sarah,Rodriguez_U95,Wayne Enterprises Unique 95,Director,123 Main St,New York,IL,10001,USA,555-0198,sarah.rodriguezu@wayneenterprisesunique.com,Other,Manufacturing,Hot,4581431,2768,GC5000 series,Yes,All,9
+William,Jackson_EV19,Variation Corp 19,Title A,123 Main St,Miami,MA,10001,USA,555-0115,fixed.variation19@variationcorp.com,Partner Referral,Finance,Hot,443347,2768,GC5000 series,Yes,All,7
+Jessica,Taylor_SC39,Johnson-Meyers (Inc) No. 39,Specialist,123 Main St,New York,WA,10001,USA,555-0153,jessica.taylorsc@specialtest.com,Other,Manufacturing,Hot,913298,2768,GC5000 series,Yes,All,2
+William,Taylor_D32,Duplicate Test Corp 32,VP,123 Main St,Denver,CO,10001,USA,555-0138,william.taylord@duplicatetestcorp.com,Phone Inquiry,Agriculture,Hot,8853105,2768,GC5000 series,Yes,All,15
+Robert,Thomas_U117,Wayne Enterprises Unique 117,Director,123 Main St,Austin,NY,10001,USA,555-0112,robert.thomasu@wayneenterprisesunique.com,Phone Inquiry,Agriculture,Hot,8249418,2768,GC5000 series,Yes,All,30
+Elizabeth,Martin_U45,Massive Dynamic Unique 45,Director,123 Main St,New York,WA,10001,USA,555-0185,elizabeth.martinu@massivedynamicunique.com,Purchased List,Finance,Hot,3507485,2768,GC5000 series,Yes,All,16
+Richard,Miller_MC14_2,MultiGrouping Company 14,Manager,123 Main St,Boston,IL,10001,USA,555-0168,richard.millermc@multigroupingcompany.com,Partner Referral,Healthcare,Hot,9290188,2768,GC5000 series,Yes,All,5
+Charles,Jackson_MC19_1,MultiGrouping Company 19,Manager,123 Main St,Miami,CO,10001,USA,555-0119,charles.jacksonmc@multigroupingcompany.com,Web,Energy,Hot,1959162,2768,GC5000 series,Yes,All,25
+Thomas,Thomas_MC16_5,MultiGrouping Company 16,Manager,123 Main St,Seattle,MA,10001,USA,555-0195,thomas.thomasmc@multigroupingcompany.com,Web,Agriculture,Hot,5660734,2768,GC5000 series,Yes,All,35
+Susan,Jones_U1,Cyberdyne Systems Unique 1,Director,123 Main St,Miami,CO,10001,USA,555-0167,susan.jonesu@cyberdynesystemsunique.com,Other,Education,Hot,8615869,2768,GC5000 series,Yes,All,21
+Charles,Miller_SC40,B&B Hardware No. 40,Specialist,123 Main St,Miami,FL,10001,USA,555-0164,charles.millersc@specialtest.com,Phone Inquiry,Education,Hot,6830027,2768,GC5000 series,Yes,All,41
+Thomas,Jones_D15,Duplicate Test Corp 15,VP,123 Main St,Chicago,CA,10001,USA,555-0127,thomas.jonesd@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,4778751,2768,GC5000 series,Yes,All,17
+Patricia,Brown_D40,Duplicate Test Corp 40,VP,123 Main St,Boston,IL,10001,USA,555-0159,patricia.brownd@duplicatetestcorp.com,Web,Finance,Hot,8175117,2768,GC5000 series,Yes,All,18
+Robert,Lopez_U73,Cyberdyne Systems Unique 73,Director,123 Main St,New York,NY,10001,USA,555-0193,robert.lopezu@cyberdynesystemsunique.com,Partner Referral,Education,Hot,9986291,2768,GC5000 series,Yes,All,2
+Jessica,Garcia_D4,Duplicate Test Corp 4,VP,123 Main St,Chicago,NY,10001,USA,555-0199,jessica.garciad@duplicatetestcorp.com,Other,Technology,Hot,2190911,2768,GC5000 series,Yes,All,29
+Joseph,Smith_U24,Hooli Unique 24,Director,123 Main St,Miami,IL,10001,USA,555-0178,joseph.smithu@hooliunique.com,Phone Inquiry,Agriculture,Hot,3560243,2768,GC5000 series,Yes,All,49
+Michael,Martinez_MC27_2,MultiGrouping Company 27,Manager,123 Main St,New York,CA,10001,USA,555-0156,michael.martinezmc@multigroupingcompany.com,Purchased List,Finance,Hot,242315,2768,GC5000 series,Yes,All,16
+Jessica,Hernandez_U47,Acme Corp Unique 47,Director,123 Main St,Austin,CO,10001,USA,555-0163,jessica.hernandezu@acmecorpunique.com,Phone Inquiry,Energy,Hot,9294424,2768,GC5000 series,Yes,All,23
+Mary,Hernandez_U110,Stark Industries Unique 110,Director,123 Main St,San Francisco,MA,10001,USA,555-0130,mary.hernandezu@starkindustriesunique.com,Web,Technology,Hot,1187421,2768,GC5000 series,Yes,All,30
+Patricia,Martinez_U35,Umbrella Corp Unique 35,Director,123 Main St,Chicago,CA,10001,USA,555-0149,patricia.martinezu@umbrellacorpunique.com,Phone Inquiry,Healthcare,Hot,4488522,2768,GC5000 series,Yes,All,41
+Robert,Jackson_U87,Stark Industries Unique 87,Director,123 Main St,Seattle,TX,10001,USA,555-0168,robert.jacksonu@starkindustriesunique.com,Phone Inquiry,Healthcare,Hot,1666494,2768,GC5000 series,Yes,All,36
+Michael,Jackson_SC44,Smith & Co. LLC No. 44,Specialist,123 Main St,Boston,TX,10001,USA,555-0175,michael.jacksonsc@specialtest.com,Web,Technology,Hot,3475480,2768,GC5000 series,Yes,All,41
+William,Williams_U42,Globex Unique 42,Director,123 Main St,San Francisco,TX,10001,USA,555-0133,william.williamsu@globexunique.com,Web,Technology,Hot,255769,2768,GC5000 series,Yes,All,40
+Jennifer,Thomas_MC10_2,MultiGrouping Company 10,Manager,123 Main St,Denver,FL,10001,USA,555-0147,jennifer.thomasmc@multigroupingcompany.com,Web,Education,Hot,2980343,2768,GC5000 series,Yes,All,10
+Thomas,Anderson_MC25_5,MultiGrouping Company 25,Manager,123 Main St,Seattle,MA,10001,USA,555-0142,thomas.andersonmc@multigroupingcompany.com,Phone Inquiry,Finance,Hot,2397158,2768,GC5000 series,Yes,All,42
+Jennifer,Jackson_U18,Cyberdyne Systems Unique 18,Director,123 Main St,New York,CO,10001,USA,555-0148,jennifer.jacksonu@cyberdynesystemsunique.com,Purchased List,Agriculture,Hot,1491816,2768,GC5000 series,Yes,All,3
+David,Taylor_MC4_3,MultiGrouping Company 4,Manager,123 Main St,Chicago,WA,10001,USA,555-0147,david.taylormc@multigroupingcompany.com,Phone Inquiry,Education,Hot,4726115,2768,GC5000 series,Yes,All,42
+Jennifer,Jones_U51,Cyberdyne Systems Unique 51,Director,123 Main St,San Francisco,FL,10001,USA,555-0115,jennifer.jonesu@cyberdynesystemsunique.com,Other,Education,Hot,8318353,2768,GC5000 series,Yes,All,13
+Mary,Jones_MC27_5,MultiGrouping Company 27,Manager,123 Main St,Denver,CO,10001,USA,555-0112,mary.jonesmc@multigroupingcompany.com,Other,Education,Hot,27657,2768,GC5000 series,Yes,All,46
+Elizabeth,Brown_EV10,Variation Corp 10,Title A,123 Main St,San Francisco,MA,10001,USA,555-0168,fixed.variation10@variationcorp.com,Phone Inquiry,Technology,Hot,4304324,2768,GC5000 series,Yes,All,7
+Linda,Garcia_MC15_2,MultiGrouping Company 15,Manager,123 Main St,Seattle,TX,10001,USA,555-0157,linda.garciamc@multigroupingcompany.com,Partner Referral,Education,Hot,4478221,2768,GC5000 series,Yes,All,40
+John,Rodriguez_MC19_5,MultiGrouping Company 19,Manager,123 Main St,Seattle,NY,10001,USA,555-0126,john.rodriguezmc@multigroupingcompany.com,Partner Referral,Technology,Hot,8176702,2768,GC5000 series,Yes,All,2
+Patricia,Taylor_D31,Duplicate Test Corp 31,VP,123 Main St,Austin,MA,10001,USA,555-0180,patricia.taylord@duplicatetestcorp.com,Phone Inquiry,Healthcare,Hot,832953,2768,GC5000 series,Yes,All,12
+Patricia,Moore_MC7_2,MultiGrouping Company 7,Manager,123 Main St,New York,FL,10001,USA,555-0179,patricia.mooremc@multigroupingcompany.com,Partner Referral,Energy,Hot,9680842,2768,GC5000 series,Yes,All,50
+James,Martin_U34,Massive Dynamic Unique 34,Director,123 Main St,Seattle,NY,10001,USA,555-0170,james.martinu@massivedynamicunique.com,Other,Energy,Hot,3433041,2768,GC5000 series,Yes,All,3
+Patricia,Taylor_D31,Duplicate Test Corp 31,VP,123 Main St,Austin,MA,10001,USA,555-0180,patricia.taylord@duplicatetestcorp.com,Phone Inquiry,Healthcare,Hot,832953,2768,GC5000 series,Yes,All,12
+Patricia,Anderson_U2,Cyberdyne Systems Unique 2,Director,123 Main St,Austin,CO,10001,USA,555-0179,patricia.andersonu@cyberdynesystemsunique.com,Purchased List,Healthcare,Hot,4889240,2768,GC5000 series,Yes,All,40
+Joseph,Hernandez_MC14_3,MultiGrouping Company 14,Manager,123 Main St,Austin,TX,10001,USA,555-0171,joseph.hernandezmc@multigroupingcompany.com,Partner Referral,Healthcare,Hot,4650532,2768,GC5000 series,Yes,All,34
+Linda,Hernandez_U113,Wayne Enterprises Unique 113,Director,123 Main St,Boston,IL,10001,USA,555-0179,linda.hernandezu@wayneenterprisesunique.com,Other,Technology,Hot,3841142,2768,GC5000 series,Yes,All,50
+Susan,Hernandez_D27,Duplicate Test Corp 27,VP,123 Main St,Austin,CA,10001,USA,555-0127,susan.hernandezd@duplicatetestcorp.com,Phone Inquiry,Energy,Hot,7734179,2768,GC5000 series,Yes,All,4
+Linda,Williams_D41,Duplicate Test Corp 41,VP,123 Main St,San Francisco,NY,10001,USA,555-0173,linda.williamsd@duplicatetestcorp.com,Purchased List,Technology,Hot,4544627,2768,GC5000 series,Yes,All,8
+John,Johnson_U127,Pied Piper Unique 127,Director,123 Main St,Miami,WA,10001,USA,555-0155,john.johnsonu@piedpiperunique.com,Other,Education,Hot,9062941,2768,GC5000 series,Yes,All,6
+Charles,Thomas_U143,Wayne Enterprises Unique 143,Director,123 Main St,Austin,CA,10001,USA,555-0136,charles.thomasu@wayneenterprisesunique.com,Other,Agriculture,Hot,4849664,2768,GC5000 series,Yes,All,39
+Linda,Anderson_D45,Duplicate Test Corp 45,VP,123 Main St,Boston,MA,10001,USA,555-0186,linda.andersond@duplicatetestcorp.com,Phone Inquiry,Technology,Hot,1355467,2768,GC5000 series,Yes,All,40
+William,Wilson_SC36,Johnson-Meyers (Inc) No. 36,Specialist,123 Main St,Seattle,CO,10001,USA,555-0153,william.wilsonsc@specialtest.com,Phone Inquiry,Technology,Hot,2204305,2768,GC5000 series,Yes,All,39
+Elizabeth,Miller_MC3_4,MultiGrouping Company 3,Manager,123 Main St,Boston,WA,10001,USA,555-0144,elizabeth.millermc@multigroupingcompany.com,Partner Referral,Technology,Hot,9801552,2768,GC5000 series,Yes,All,43
+Karen,Gonzalez_MC8_5,MultiGrouping Company 8,Manager,123 Main St,New York,TX,10001,USA,555-0188,karen.gonzalezmc@multigroupingcompany.com,Phone Inquiry,Education,Hot,1834133,2768,GC5000 series,Yes,All,36
+Linda,Taylor_U50,Globex Unique 50,Director,123 Main St,Chicago,MA,10001,USA,555-0197,linda.tayloru@globexunique.com,Purchased List,Manufacturing,Hot,2487909,2768,GC5000 series,Yes,All,3
+Thomas,Garcia_SC37,Johnson-Meyers (Inc) No. 37,Specialist,123 Main St,New York,IL,10001,USA,555-0141,thomas.garciasc@specialtest.com,Web,Education,Hot,949435,2768,GC5000 series,Yes,All,29
+Karen,Thomas_U66,Pied Piper Unique 66,Director,123 Main St,New York,CA,10001,USA,555-0115,karen.thomasu@piedpiperunique.com,Web,Finance,Hot,1261195,2768,GC5000 series,Yes,All,37
+Jennifer,Jones_D1,Duplicate Test Corp 1,VP,123 Main St,Seattle,MA,10001,USA,555-0131,jennifer.jonesd@duplicatetestcorp.com,Purchased List,Energy,Hot,5539961,2768,GC5000 series,Yes,All,5
+Michael,Garcia_D12,Duplicate Test Corp 12,VP,123 Main St,Seattle,WA,10001,USA,555-0159,michael.garciad@duplicatetestcorp.com,Partner Referral,Agriculture,Hot,8058848,2768,GC5000 series,Yes,All,48
+Sarah,Gonzalez_D43,Duplicate Test Corp 43,VP,123 Main St,San Francisco,FL,10001,USA,555-0114,sarah.gonzalezd@duplicatetestcorp.com,Other,Finance,Hot,7117057,2768,GC5000 series,Yes,All,49
+Linda,Gonzalez_D20,Duplicate Test Corp 20,VP,123 Main St,Seattle,FL,10001,USA,555-0124,linda.gonzalezd@duplicatetestcorp.com,Other,Education,Hot,9536228,2768,GC5000 series,Yes,All,36
+Thomas,Jones_U100,Pied Piper Unique 100,Director,123 Main St,Seattle,FL,10001,USA,555-0141,thomas.jonesu@piedpiperunique.com,Other,Energy,Hot,4759046,2768,GC5000 series,Yes,All,42
+Susan,Wilson_D30,Duplicate Test Corp 30,VP,123 Main St,Denver,FL,10001,USA,555-0158,susan.wilsond@duplicatetestcorp.com,Web,Finance,Hot,6739469,2768,GC5000 series,Yes,All,29
+VarElizabeth,Brown_EV7,Variation Corp 7,Title B,123 Main St,Austin,WA,10001,USA,555-0140,fixed.variation7@variationcorp.com,Web,Technology,Hot,4916073,2768,GC5000 series,Yes,All,45
+Linda,Jones_MC3_5,MultiGrouping Company 3,Manager,123 Main St,Austin,IL,10001,USA,555-0199,linda.jonesmc@multigroupingcompany.com,Partner Referral,Manufacturing,Hot,7452052,2768,GC5000 series,Yes,All,7
+Robert,Wilson_EV11,Variation Corp 11,Title A,123 Main St,San Francisco,FL,10001,USA,555-0113,fixed.variation11@variationcorp.com,Partner Referral,Technology,Hot,7945333,2768,GC5000 series,Yes,All,47
+Joseph,Thomas_SC45,Smith & Co. LLC No. 45,Specialist,123 Main St,New York,NY,10001,USA,555-0143,joseph.thomassc@specialtest.com,Other,Healthcare,Hot,2850936,2768,GC5000 series,Yes,All,29
+Linda,Anderson_U70,Cyberdyne Systems Unique 70,Director,123 Main St,Boston,TX,10001,USA,555-0117,linda.andersonu@cyberdynesystemsunique.com,Phone Inquiry,Healthcare,Hot,6096353,2768,GC5000 series,Yes,All,24
+Jessica,Davis_U96,Cyberdyne Systems Unique 96,Director,123 Main St,Chicago,FL,10001,USA,555-0139,jessica.davisu@cyberdynesystemsunique.com,Phone Inquiry,Healthcare,Hot,5776995,2768,GC5000 series,Yes,All,34
+John,Martin_SC29,O'Reilly Auto No. 29,Specialist,123 Main St,New York,TX,10001,USA,555-0121,john.martinsc@specialtest.com,Partner Referral,Finance,Hot,339846,2768,GC5000 series,Yes,All,19
+Patricia,Brown_U104,Cyberdyne Systems Unique 104,Director,123 Main St,Boston,FL,10001,USA,555-0114,patricia.brownu@cyberdynesystemsunique.com,Other,Agriculture,Hot,7927581,2768,GC5000 series,Yes,All,44
+William,Gonzalez_MC30_5,MultiGrouping Company 30,Manager,123 Main St,Boston,WA,10001,USA,555-0177,william.gonzalezmc@multigroupingcompany.com,Web,Healthcare,Hot,9004687,2768,GC5000 series,Yes,All,21
+James,Jackson_MC12_5,MultiGrouping Company 12,Manager,123 Main St,New York,TX,10001,USA,555-0166,james.jacksonmc@multigroupingcompany.com,Web,Agriculture,Hot,2566862,2768,GC5000 series,Yes,All,28
+Charles,Thomas_U62,Wayne Enterprises Unique 62,Director,123 Main St,New York,IL,10001,USA,555-0190,charles.thomasu@wayneenterprisesunique.com,Other,Manufacturing,Hot,4591938,2768,GC5000 series,Yes,All,47
+Jennifer,Martin_D17,Duplicate Test Corp 17,VP,123 Main St,Seattle,NY,10001,USA,555-0172,jennifer.martind@duplicatetestcorp.com,Other,Technology,Hot,228491,2768,GC5000 series,Yes,All,26
+Jennifer,Moore_D3,Duplicate Test Corp 3,VP,123 Main St,Chicago,CA,10001,USA,555-0158,jennifer.moored@duplicatetestcorp.com,Web,Manufacturing,Hot,5593146,2768,GC5000 series,Yes,All,26
+Charles,Martin_MC22_4,MultiGrouping Company 22,Manager,123 Main St,Chicago,CA,10001,USA,555-0199,charles.martinmc@multigroupingcompany.com,Web,Manufacturing,Hot,1586618,2768,GC5000 series,Yes,All,13
+Michael,Taylor_EV23,Variation Corp 23,Title A,123 Main St,Denver,CO,10001,USA,555-0113,fixed.variation23@variationcorp.com,Web,Finance,Hot,4280767,2768,GC5000 series,Yes,All,45
+Thomas,Martinez_U31,Massive Dynamic Unique 31,Director,123 Main St,New York,NY,10001,USA,555-0190,thomas.martinezu@massivedynamicunique.com,Other,Agriculture,Hot,7204360,2768,GC5000 series,Yes,All,4
+Joseph,Garcia_SC21,O'Reilly Auto No. 21,Specialist,123 Main St,New York,FL,10001,USA,555-0155,joseph.garciasc@specialtest.com,Purchased List,Agriculture,Hot,4629069,2768,GC5000 series,Yes,All,18
+James,Taylor_U76,Globex Unique 76,Director,123 Main St,Chicago,CA,10001,USA,555-0120,james.tayloru@globexunique.com,Phone Inquiry,Technology,Hot,9256348,2768,GC5000 series,Yes,All,6
+Karen,Moore_U80,Acme Corp Unique 80,Director,123 Main St,Boston,CO,10001,USA,555-0154,karen.mooreu@acmecorpunique.com,Purchased List,Education,Hot,2707368,2768,GC5000 series,Yes,All,24
+Robert,Jones_MC12_1,MultiGrouping Company 12,Manager,123 Main St,Seattle,TX,10001,USA,555-0121,robert.jonesmc@multigroupingcompany.com,Partner Referral,Finance,Hot,5375305,2768,GC5000 series,Yes,All,25
+Robert,Thomas_D39,Duplicate Test Corp 39,VP,123 Main St,Denver,NY,10001,USA,555-0137,robert.thomasd@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,3366804,2768,GC5000 series,Yes,All,32
+Barbara,Garcia_U7,Initech Unique 7,Director,123 Main St,New York,MA,10001,USA,555-0171,barbara.garciau@initechunique.com,Purchased List,Technology,Hot,5216027,2768,GC5000 series,Yes,All,13
+Robert,Hernandez_SC35,Johnson-Meyers (Inc) No. 35,Specialist,123 Main St,New York,CO,10001,USA,555-0175,robert.hernandezsc@specialtest.com,Other,Finance,Hot,6463400,2768,GC5000 series,Yes,All,2
+Linda,Brown_U90,Hooli Unique 90,Director,123 Main St,Chicago,CA,10001,USA,555-0175,linda.brownu@hooliunique.com,Web,Education,Hot,6092671,2768,GC5000 series,Yes,All,28
+Linda,Jones_U124,Stark Industries Unique 124,Director,123 Main St,Seattle,FL,10001,USA,555-0173,linda.jonesu@starkindustriesunique.com,Other,Manufacturing,Hot,2314466,2768,GC5000 series,Yes,All,5
+Linda,Lopez_MC24_1,MultiGrouping Company 24,Manager,123 Main St,Boston,CO,10001,USA,555-0159,linda.lopezmc@multigroupingcompany.com,Purchased List,Technology,Hot,6366464,2768,GC5000 series,Yes,All,1
+Susan,Wilson_D30,Duplicate Test Corp 30,VP,123 Main St,Denver,FL,10001,USA,555-0158,susan.wilsond@duplicatetestcorp.com,Web,Finance,Hot,6739469,2768,GC5000 series,Yes,All,29
+William,Moore_D38,Duplicate Test Corp 38,VP,123 Main St,New York,CA,10001,USA,555-0186,william.moored@duplicatetestcorp.com,Other,Agriculture,Hot,6438992,2768,GC5000 series,Yes,All,9
+Robert,Garcia_U28,Wayne Enterprises Unique 28,Director,123 Main St,Seattle,CO,10001,USA,555-0115,robert.garciau@wayneenterprisesunique.com,Partner Referral,Education,Hot,1678468,2768,GC5000 series,Yes,All,16
+Sarah,Brown_D13,Duplicate Test Corp 13,VP,123 Main St,Austin,WA,10001,USA,555-0122,sarah.brownd@duplicatetestcorp.com,Web,Energy,Hot,9165401,2768,GC5000 series,Yes,All,36
+Barbara,Taylor_U38,Cyberdyne Systems Unique 38,Director,123 Main St,Austin,CO,10001,USA,555-0148,barbara.tayloru@cyberdynesystemsunique.com,Partner Referral,Healthcare,Hot,5482059,2768,GC5000 series,Yes,All,27
+VarMichael,Taylor_EV23,Variation Corp 23,Title B,123 Main St,Miami,TX,10001,USA,555-0115,fixed.variation23@variationcorp.com,Purchased List,Agriculture,Hot,6303740,2768,GC5000 series,Yes,All,31
+VarRobert,Wilson_EV11,Variation Corp 11,Title B,123 Main St,New York,TX,10001,USA,555-0136,fixed.variation11@variationcorp.com,Other,Healthcare,Hot,7753717,2768,GC5000 series,Yes,All,50
+Jennifer,Davis_U98,Massive Dynamic Unique 98,Director,123 Main St,Austin,CA,10001,USA,555-0166,jennifer.davisu@massivedynamicunique.com,Partner Referral,Energy,Hot,1484054,2768,GC5000 series,Yes,All,18
+Jennifer,Hernandez_MC28_3,MultiGrouping Company 28,Manager,123 Main St,Seattle,TX,10001,USA,555-0193,jennifer.hernandezmc@multigroupingcompany.com,Web,Technology,Hot,9177819,2768,GC5000 series,Yes,All,28
+Sarah,Miller_EV18,Variation Corp 18,Title A,123 Main St,Austin,NY,10001,USA,555-0189,fixed.variation18@variationcorp.com,Other,Technology,Hot,7395523,2768,GC5000 series,Yes,All,2
+Patricia,Thomas_SC42,O'Reilly Auto No. 42,Specialist,123 Main St,San Francisco,FL,10001,USA,555-0178,patricia.thomassc@specialtest.com,Partner Referral,Finance,Hot,3397202,2768,GC5000 series,Yes,All,36
+Susan,Johnson_U147,Hooli Unique 147,Director,123 Main St,Boston,TX,10001,USA,555-0139,susan.johnsonu@hooliunique.com,Partner Referral,Finance,Hot,2875715,2768,GC5000 series,Yes,All,18
+James,Thomas_SC50,O'Reilly Auto No. 50,Specialist,123 Main St,Austin,TX,10001,USA,555-0119,james.thomassc@specialtest.com,Phone Inquiry,Healthcare,Hot,6248586,2768,GC5000 series,Yes,All,46
+Robert,Lopez_D34,Duplicate Test Corp 34,VP,123 Main St,Miami,CA,10001,USA,555-0116,robert.lopezd@duplicatetestcorp.com,Purchased List,Technology,Hot,1683549,2768,GC5000 series,Yes,All,20
+James,Rodriguez_U94,Pied Piper Unique 94,Director,123 Main St,Miami,CA,10001,USA,555-0196,james.rodriguezu@piedpiperunique.com,Other,Energy,Hot,9791695,2768,GC5000 series,Yes,All,42
+Sarah,Rodriguez_U138,Pied Piper Unique 138,Director,123 Main St,New York,IL,10001,USA,555-0129,sarah.rodriguezu@piedpiperunique.com,Phone Inquiry,Healthcare,Hot,2486000,2768,GC5000 series,Yes,All,48
+Robert,Taylor_U56,Hooli Unique 56,Director,123 Main St,Denver,FL,10001,USA,555-0187,robert.tayloru@hooliunique.com,Web,Energy,Hot,323884,2768,GC5000 series,Yes,All,2
+David,Martin_D46,Duplicate Test Corp 46,VP,123 Main St,Seattle,NY,10001,USA,555-0112,david.martind@duplicatetestcorp.com,Other,Manufacturing,Hot,6791520,2768,GC5000 series,Yes,All,5
+Robert,Lopez_D29,Duplicate Test Corp 29,VP,123 Main St,Chicago,IL,10001,USA,555-0141,robert.lopezd@duplicatetestcorp.com,Other,Energy,Hot,3463845,2768,GC5000 series,Yes,All,33
+Patricia,Lopez_MC20_4,MultiGrouping Company 20,Manager,123 Main St,Seattle,NY,10001,USA,555-0145,patricia.lopezmc@multigroupingcompany.com,Other,Manufacturing,Hot,8863926,2768,GC5000 series,Yes,All,5
+Susan,Anderson_SC18,Johnson-Meyers (Inc) No. 18,Specialist,123 Main St,Miami,IL,10001,USA,555-0182,susan.andersonsc@specialtest.com,Phone Inquiry,Agriculture,Hot,5338941,2768,GC5000 series,Yes,All,32
+Thomas,Anderson_SC17,Smith & Co. LLC No. 17,Specialist,123 Main St,Miami,NY,10001,USA,555-0110,thomas.andersonsc@specialtest.com,Web,Education,Hot,5999685,2768,GC5000 series,Yes,All,37
+Sarah,Garcia_U60,Initech Unique 60,Director,123 Main St,Denver,TX,10001,USA,555-0155,sarah.garciau@initechunique.com,Web,Finance,Hot,6073063,2768,GC5000 series,Yes,All,21
+Elizabeth,Williams_SC30,O'Reilly Auto No. 30,Specialist,123 Main St,San Francisco,CA,10001,USA,555-0149,elizabeth.williamssc@specialtest.com,Phone Inquiry,Agriculture,Hot,7528492,2768,GC5000 series,Yes,All,5
+Joseph,Jones_U125,Initech Unique 125,Director,123 Main St,Seattle,FL,10001,USA,555-0118,joseph.jonesu@initechunique.com,Purchased List,Energy,Hot,107518,2768,GC5000 series,Yes,All,23
+Jessica,Miller_U12,Hooli Unique 12,Director,123 Main St,Boston,MA,10001,USA,555-0161,jessica.milleru@hooliunique.com,Purchased List,Agriculture,Hot,6755454,2768,GC5000 series,Yes,All,35
+Linda,Lopez_MC20_5,MultiGrouping Company 20,Manager,123 Main St,New York,IL,10001,USA,555-0170,linda.lopezmc@multigroupingcompany.com,Purchased List,Agriculture,Hot,5511878,2768,GC5000 series,Yes,All,28
+VarSarah,Miller_EV18,Variation Corp 18,Title B,123 Main St,Miami,MA,10001,USA,555-0118,fixed.variation18@variationcorp.com,Phone Inquiry,Energy,Hot,380460,2768,GC5000 series,Yes,All,7
+Barbara,Wilson_MC7_4,MultiGrouping Company 7,Manager,123 Main St,Austin,FL,10001,USA,555-0122,barbara.wilsonmc@multigroupingcompany.com,Other,Finance,Hot,5584607,2768,GC5000 series,Yes,All,11
+Thomas,Jones_D15,Duplicate Test Corp 15,VP,123 Main St,Chicago,CA,10001,USA,555-0127,thomas.jonesd@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,4778751,2768,GC5000 series,Yes,All,17
+John,Jones_U78,Umbrella Corp Unique 78,Director,123 Main St,Austin,CA,10001,USA,555-0167,john.jonesu@umbrellacorpunique.com,Web,Healthcare,Hot,7527919,2768,GC5000 series,Yes,All,36
+David,Wilson_SC10,O'Reilly Auto No. 10,Specialist,123 Main St,Boston,CO,10001,USA,555-0115,david.wilsonsc@specialtest.com,Phone Inquiry,Agriculture,Hot,9191194,2768,GC5000 series,Yes,All,2
+Elizabeth,Gonzalez_MC30_2,MultiGrouping Company 30,Manager,123 Main St,Austin,CA,10001,USA,555-0166,elizabeth.gonzalezmc@multigroupingcompany.com,Partner Referral,Manufacturing,Hot,2917887,2768,GC5000 series,Yes,All,21
+Jessica,Miller_U53,Hooli Unique 53,Director,123 Main St,Chicago,IL,10001,USA,555-0148,jessica.milleru@hooliunique.com,Phone Inquiry,Manufacturing,Hot,8275206,2768,GC5000 series,Yes,All,38
+Elizabeth,Anderson_EV22,Variation Corp 22,Title A,123 Main St,Denver,FL,10001,USA,555-0155,fixed.variation22@variationcorp.com,Purchased List,Healthcare,Hot,2670887,2768,GC5000 series,Yes,All,45
+William,Jones_MC7_3,MultiGrouping Company 7,Manager,123 Main St,Austin,WA,10001,USA,555-0154,william.jonesmc@multigroupingcompany.com,Phone Inquiry,Finance,Hot,3568248,2768,GC5000 series,Yes,All,49
+Barbara,Taylor_U82,Initech Unique 82,Director,123 Main St,Boston,CA,10001,USA,555-0142,barbara.tayloru@initechunique.com,Partner Referral,Manufacturing,Hot,6952124,2768,GC5000 series,Yes,All,23
+Sarah,Johnson_U142,Wayne Enterprises Unique 142,Director,123 Main St,Miami,IL,10001,USA,555-0133,sarah.johnsonu@wayneenterprisesunique.com,Web,Technology,Hot,2531602,2768,GC5000 series,Yes,All,30
+Linda,Hernandez_D8,Duplicate Test Corp 8,VP,123 Main St,Austin,TX,10001,USA,555-0122,linda.hernandezd@duplicatetestcorp.com,Partner Referral,Education,Hot,6516098,2768,GC5000 series,Yes,All,7
+Mary,Thomas_MC2_1,MultiGrouping Company 2,Manager,123 Main St,San Francisco,MA,10001,USA,555-0186,mary.thomasmc@multigroupingcompany.com,Partner Referral,Healthcare,Hot,478804,2768,GC5000 series,Yes,All,22
+John,Martin_U55,Cyberdyne Systems Unique 55,Director,123 Main St,Miami,IL,10001,USA,555-0180,john.martinu@cyberdynesystemsunique.com,Partner Referral,Manufacturing,Hot,5741898,2768,GC5000 series,Yes,All,9
+Elizabeth,Hernandez_U14,Initech Unique 14,Director,123 Main St,New York,IL,10001,USA,555-0114,elizabeth.hernandezu@initechunique.com,Phone Inquiry,Finance,Hot,5256558,2768,GC5000 series,Yes,All,49
+VarWilliam,Jackson_EV19,Variation Corp 19,Title B,123 Main St,Denver,WA,10001,USA,555-0174,fixed.variation19@variationcorp.com,Purchased List,Agriculture,Hot,523569,2768,GC5000 series,Yes,All,38
+Patricia,Williams_MC15_5,MultiGrouping Company 15,Manager,123 Main St,New York,WA,10001,USA,555-0165,patricia.williamsmc@multigroupingcompany.com,Phone Inquiry,Manufacturing,Hot,1831050,2768,GC5000 series,Yes,All,17
+Linda,Smith_MC19_3,MultiGrouping Company 19,Manager,123 Main St,Seattle,CA,10001,USA,555-0180,linda.smithmc@multigroupingcompany.com,Phone Inquiry,Healthcare,Hot,8666373,2768,GC5000 series,Yes,All,15
+William,Jones_MC4_2,MultiGrouping Company 4,Manager,123 Main St,Austin,TX,10001,USA,555-0138,william.jonesmc@multigroupingcompany.com,Phone Inquiry,Manufacturing,Hot,3456752,2768,GC5000 series,Yes,All,29
+Jennifer,Martin_MC10_5,MultiGrouping Company 10,Manager,123 Main St,Miami,TX,10001,USA,555-0164,jennifer.martinmc@multigroupingcompany.com,Partner Referral,Finance,Hot,2958061,2768,GC5000 series,Yes,All,38
+Charles,Hernandez_SC41,Johnson-Meyers (Inc) No. 41,Specialist,123 Main St,Austin,FL,10001,USA,555-0155,charles.hernandezsc@specialtest.com,Other,Manufacturing,Hot,8164410,2768,GC5000 series,Yes,All,30
+Sarah,Lopez_MC28_4,MultiGrouping Company 28,Manager,123 Main St,Boston,CO,10001,USA,555-0162,sarah.lopezmc@multigroupingcompany.com,Purchased List,Manufacturing,Hot,9838577,2768,GC5000 series,Yes,All,9
+William,Brown_MC9_3,MultiGrouping Company 9,Manager,123 Main St,Austin,MA,10001,USA,555-0155,william.brownmc@multigroupingcompany.com,Other,Education,Hot,565699,2768,GC5000 series,Yes,All,37
+Michael,Anderson_SC4,B&B Hardware No. 4,Specialist,123 Main St,Miami,NY,10001,USA,555-0144,michael.andersonsc@specialtest.com,Web,Manufacturing,Hot,6003635,2768,GC5000 series,Yes,All,13
+John,Anderson_D5,Duplicate Test Corp 5,VP,123 Main St,Denver,FL,10001,USA,555-0175,john.andersond@duplicatetestcorp.com,Purchased List,Education,Hot,9455619,2768,GC5000 series,Yes,All,3
+Linda,Williams_SC16,O'Reilly Auto No. 16,Specialist,123 Main St,Miami,TX,10001,USA,555-0118,linda.williamssc@specialtest.com,Purchased List,Energy,Hot,260398,2768,GC5000 series,Yes,All,19
+Richard,Martin_MC18_5,MultiGrouping Company 18,Manager,123 Main St,San Francisco,CA,10001,USA,555-0119,richard.martinmc@multigroupingcompany.com,Purchased List,Energy,Hot,3785424,2768,GC5000 series,Yes,All,14
+Thomas,Lopez_EV16,Variation Corp 16,Title A,123 Main St,Austin,CA,10001,USA,555-0195,fixed.variation16@variationcorp.com,Web,Education,Hot,4951080,2768,GC5000 series,Yes,All,42
+Jennifer,Hernandez_MC8_3,MultiGrouping Company 8,Manager,123 Main St,San Francisco,TX,10001,USA,555-0136,jennifer.hernandezmc@multigroupingcompany.com,Phone Inquiry,Energy,Hot,392556,2768,GC5000 series,Yes,All,25
+Karen,Williams_U121,Umbrella Corp Unique 121,Director,123 Main St,New York,CA,10001,USA,555-0191,karen.williamsu@umbrellacorpunique.com,Web,Healthcare,Hot,5415583,2768,GC5000 series,Yes,All,38
+Karen,Williams_D6,Duplicate Test Corp 6,VP,123 Main St,Austin,MA,10001,USA,555-0153,karen.williamsd@duplicatetestcorp.com,Purchased List,Finance,Hot,3102310,2768,GC5000 series,Yes,All,50
+William,Jackson_D49,Duplicate Test Corp 49,VP,123 Main St,Chicago,NY,10001,USA,555-0124,william.jacksond@duplicatetestcorp.com,Other,Manufacturing,Hot,2495195,2768,GC5000 series,Yes,All,44
+Jessica,Anderson_SC26,O'Reilly Auto No. 26,Specialist,123 Main St,Boston,NY,10001,USA,555-0152,jessica.andersonsc@specialtest.com,Other,Healthcare,Hot,2262964,2768,GC5000 series,Yes,All,20
+James,Brown_MC26_5,MultiGrouping Company 26,Manager,123 Main St,Denver,CO,10001,USA,555-0126,james.brownmc@multigroupingcompany.com,Other,Technology,Hot,1643922,2768,GC5000 series,Yes,All,25
+Linda,Miller_MC23_4,MultiGrouping Company 23,Manager,123 Main St,Austin,FL,10001,USA,555-0193,linda.millermc@multigroupingcompany.com,Phone Inquiry,Healthcare,Hot,1876213,2768,GC5000 series,Yes,All,48
+John,Martinez_U5,Pied Piper Unique 5,Director,123 Main St,Boston,TX,10001,USA,555-0166,john.martinezu@piedpiperunique.com,Phone Inquiry,Healthcare,Hot,1757420,2768,GC5000 series,Yes,All,6
+Joseph,Smith_D33,Duplicate Test Corp 33,VP,123 Main St,Denver,CO,10001,USA,555-0198,joseph.smithd@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,6169434,2768,GC5000 series,Yes,All,8
+Elizabeth,Garcia_SC48,B&B Hardware No. 48,Specialist,123 Main St,Boston,IL,10001,USA,555-0111,elizabeth.garciasc@specialtest.com,Purchased List,Manufacturing,Hot,2100154,2768,GC5000 series,Yes,All,6
+Charles,Thomas_EV8,Variation Corp 8,Title A,123 Main St,Seattle,CO,10001,USA,555-0123,fixed.variation8@variationcorp.com,Web,Technology,Hot,5859523,2768,GC5000 series,Yes,All,5
+Linda,Thomas_EV9,Variation Corp 9,Title A,123 Main St,New York,FL,10001,USA,555-0136,fixed.variation9@variationcorp.com,Partner Referral,Finance,Hot,672061,2768,GC5000 series,Yes,All,31
+Jessica,Jackson_MC9_5,MultiGrouping Company 9,Manager,123 Main St,Austin,MA,10001,USA,555-0114,jessica.jacksonmc@multigroupingcompany.com,Partner Referral,Energy,Hot,9629311,2768,GC5000 series,Yes,All,26
+Karen,Martin_U141,Globex Unique 141,Director,123 Main St,Chicago,WA,10001,USA,555-0143,karen.martinu@globexunique.com,Purchased List,Healthcare,Hot,8751308,2768,GC5000 series,Yes,All,41
+Elizabeth,Moore_D22,Duplicate Test Corp 22,VP,123 Main St,Boston,TX,10001,USA,555-0152,elizabeth.moored@duplicatetestcorp.com,Other,Education,Hot,9904911,2768,GC5000 series,Yes,All,41
+Robert,Smith_MC11_4,MultiGrouping Company 11,Manager,123 Main St,Seattle,NY,10001,USA,555-0153,robert.smithmc@multigroupingcompany.com,Web,Manufacturing,Hot,9216519,2768,GC5000 series,Yes,All,27
+Michael,Garcia_D12,Duplicate Test Corp 12,VP,123 Main St,Seattle,WA,10001,USA,555-0159,michael.garciad@duplicatetestcorp.com,Partner Referral,Agriculture,Hot,8058848,2768,GC5000 series,Yes,All,48
+Barbara,Wilson_D11,Duplicate Test Corp 11,VP,123 Main St,Chicago,FL,10001,USA,555-0158,barbara.wilsond@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,7923790,2768,GC5000 series,Yes,All,8
+VarDavid,Miller_EV2,Variation Corp 2,Title B,123 Main St,Seattle,NY,10001,USA,555-0157,fixed.variation2@variationcorp.com,Web,Technology,Hot,9072946,2768,GC5000 series,Yes,All,49
+Joseph,Wilson_D28,Duplicate Test Corp 28,VP,123 Main St,Miami,CO,10001,USA,555-0110,joseph.wilsond@duplicatetestcorp.com,Partner Referral,Healthcare,Hot,6419579,2768,GC5000 series,Yes,All,3
+Sarah,Johnson_MC6_3,MultiGrouping Company 6,Manager,123 Main St,New York,IL,10001,USA,555-0186,sarah.johnsonmc@multigroupingcompany.com,Phone Inquiry,Agriculture,Hot,6439426,2768,GC5000 series,Yes,All,38
+Joseph,Gonzalez_U64,Globex Unique 64,Director,123 Main St,New York,CA,10001,USA,555-0154,joseph.gonzalezu@globexunique.com,Partner Referral,Finance,Hot,6515707,2768,GC5000 series,Yes,All,48
+Sarah,Miller_MC2_5,MultiGrouping Company 2,Manager,123 Main St,Chicago,CA,10001,USA,555-0159,sarah.millermc@multigroupingcompany.com,Purchased List,Healthcare,Hot,7143599,2768,GC5000 series,Yes,All,5
+David,Miller_EV2,Variation Corp 2,Title A,123 Main St,Miami,FL,10001,USA,555-0174,fixed.variation2@variationcorp.com,Partner Referral,Manufacturing,Hot,4325384,2768,GC5000 series,Yes,All,44
+Mary,Garcia_SC38,O'Reilly Auto No. 38,Specialist,123 Main St,Miami,FL,10001,USA,555-0194,mary.garciasc@specialtest.com,Phone Inquiry,Energy,Hot,5186573,2768,GC5000 series,Yes,All,29
+VarLinda,Martin_EV14,Variation Corp 14,Title B,123 Main St,San Francisco,WA,10001,USA,555-0117,fixed.variation14@variationcorp.com,Purchased List,Manufacturing,Hot,7117672,2768,GC5000 series,Yes,All,35
+William,Martinez_U123,Globex Unique 123,Director,123 Main St,New York,CO,10001,USA,555-0174,william.martinezu@globexunique.com,Partner Referral,Education,Hot,8636151,2768,GC5000 series,Yes,All,4
+Robert,Johnson_MC24_3,MultiGrouping Company 24,Manager,123 Main St,Boston,NY,10001,USA,555-0183,robert.johnsonmc@multigroupingcompany.com,Partner Referral,Finance,Hot,7968140,2768,GC5000 series,Yes,All,5
+Michael,Rodriguez_MC18_1,MultiGrouping Company 18,Manager,123 Main St,Denver,TX,10001,USA,555-0113,michael.rodriguezmc@multigroupingcompany.com,Purchased List,Energy,Hot,1857420,2768,GC5000 series,Yes,All,16
+Richard,Anderson_MC25_3,MultiGrouping Company 25,Manager,123 Main St,Denver,MA,10001,USA,555-0190,richard.andersonmc@multigroupingcompany.com,Phone Inquiry,Agriculture,Hot,9886622,2768,GC5000 series,Yes,All,8
+John,Martinez_MC22_1,MultiGrouping Company 22,Manager,123 Main St,San Francisco,TX,10001,USA,555-0170,john.martinezmc@multigroupingcompany.com,Phone Inquiry,Technology,Hot,7438507,2768,GC5000 series,Yes,All,2
+David,Brown_SC28,Johnson-Meyers (Inc) No. 28,Specialist,123 Main St,San Francisco,IL,10001,USA,555-0116,david.brownsc@specialtest.com,Purchased List,Technology,Hot,1659778,2768,GC5000 series,Yes,All,4
+Thomas,Brown_D18,Duplicate Test Corp 18,VP,123 Main St,Denver,MA,10001,USA,555-0153,thomas.brownd@duplicatetestcorp.com,Web,Energy,Hot,1242303,2768,GC5000 series,Yes,All,28
+Robert,Rodriguez_D14,Duplicate Test Corp 14,VP,123 Main St,Chicago,FL,10001,USA,555-0165,robert.rodriguezd@duplicatetestcorp.com,Phone Inquiry,Finance,Hot,3216422,2768,GC5000 series,Yes,All,39
+Patricia,Martin_U99,Wayne Enterprises Unique 99,Director,123 Main St,Chicago,TX,10001,USA,555-0129,patricia.martinu@wayneenterprisesunique.com,Phone Inquiry,Agriculture,Hot,4318964,2768,GC5000 series,Yes,All,25
+David,Smith_MC7_1,MultiGrouping Company 7,Manager,123 Main St,Austin,IL,10001,USA,555-0189,david.smithmc@multigroupingcompany.com,Phone Inquiry,Finance,Hot,9026358,2768,GC5000 series,Yes,All,10
+William,Moore_MC28_2,MultiGrouping Company 28,Manager,123 Main St,Boston,IL,10001,USA,555-0179,william.mooremc@multigroupingcompany.com,Purchased List,Technology,Hot,2922316,2768,GC5000 series,Yes,All,40
+Charles,Rodriguez_MC25_1,MultiGrouping Company 25,Manager,123 Main St,Chicago,FL,10001,USA,555-0112,charles.rodriguezmc@multigroupingcompany.com,Partner Referral,Technology,Hot,8960070,2768,GC5000 series,Yes,All,25
+William,Moore_SC3,Johnson-Meyers (Inc) No. 3,Specialist,123 Main St,New York,MA,10001,USA,555-0126,william.mooresc@specialtest.com,Phone Inquiry,Energy,Hot,7194066,2768,GC5000 series,Yes,All,38
+Patricia,Moore_U23,Stark Industries Unique 23,Director,123 Main St,Miami,WA,10001,USA,555-0131,patricia.mooreu@starkindustriesunique.com,Other,Technology,Hot,4124540,2768,GC5000 series,Yes,All,43
+John,Thomas_MC23_2,MultiGrouping Company 23,Manager,123 Main St,Chicago,IL,10001,USA,555-0121,john.thomasmc@multigroupingcompany.com,Phone Inquiry,Technology,Hot,6548628,2768,GC5000 series,Yes,All,11
+Robert,Rodriguez_D14,Duplicate Test Corp 14,VP,123 Main St,Chicago,FL,10001,USA,555-0165,robert.rodriguezd@duplicatetestcorp.com,Phone Inquiry,Finance,Hot,3216422,2768,GC5000 series,Yes,All,39
+Patricia,Miller_EV15,Variation Corp 15,Title A,123 Main St,New York,FL,10001,USA,555-0191,fixed.variation15@variationcorp.com,Phone Inquiry,Manufacturing,Hot,7693282,2768,GC5000 series,Yes,All,45
+Elizabeth,Gonzalez_U40,Initech Unique 40,Director,123 Main St,Denver,NY,10001,USA,555-0113,elizabeth.gonzalezu@initechunique.com,Partner Referral,Manufacturing,Hot,3707766,2768,GC5000 series,Yes,All,30
+Karen,Thomas_EV17,Variation Corp 17,Title A,123 Main St,Austin,CA,10001,USA,555-0159,fixed.variation17@variationcorp.com,Other,Agriculture,Hot,7295534,2768,GC5000 series,Yes,All,33
+Linda,Taylor_U19,Hooli Unique 19,Director,123 Main St,Chicago,FL,10001,USA,555-0126,linda.tayloru@hooliunique.com,Partner Referral,Manufacturing,Hot,3244554,2768,GC5000 series,Yes,All,31
+Linda,Smith_MC16_4,MultiGrouping Company 16,Manager,123 Main St,Austin,FL,10001,USA,555-0167,linda.smithmc@multigroupingcompany.com,Partner Referral,Healthcare,Hot,2076792,2768,GC5000 series,Yes,All,23
+Susan,Davis_D21,Duplicate Test Corp 21,VP,123 Main St,San Francisco,CA,10001,USA,555-0149,susan.davisd@duplicatetestcorp.com,Phone Inquiry,Energy,Hot,1207728,2768,GC5000 series,Yes,All,30
+Charles,Hernandez_D47,Duplicate Test Corp 47,VP,123 Main St,New York,TX,10001,USA,555-0120,charles.hernandezd@duplicatetestcorp.com,Partner Referral,Healthcare,Hot,8171557,2768,GC5000 series,Yes,All,20
+Linda,Lopez_U46,Massive Dynamic Unique 46,Director,123 Main St,Austin,CO,10001,USA,555-0150,linda.lopezu@massivedynamicunique.com,Purchased List,Education,Hot,3619395,2768,GC5000 series,Yes,All,5
+John,Garcia_MC29_3,MultiGrouping Company 29,Manager,123 Main St,Seattle,IL,10001,USA,555-0115,john.garciamc@multigroupingcompany.com,Partner Referral,Finance,Hot,150206,2768,GC5000 series,Yes,All,6
+Karen,Martin_MC24_2,MultiGrouping Company 24,Manager,123 Main St,Denver,WA,10001,USA,555-0115,karen.martinmc@multigroupingcompany.com,Web,Energy,Hot,7235833,2768,GC5000 series,Yes,All,23
+James,Lopez_D48,Duplicate Test Corp 48,VP,123 Main St,Boston,CA,10001,USA,555-0116,james.lopezd@duplicatetestcorp.com,Phone Inquiry,Finance,Hot,6824173,2768,GC5000 series,Yes,All,3
+Patricia,Anderson_D16,Duplicate Test Corp 16,VP,123 Main St,San Francisco,TX,10001,USA,555-0112,patricia.andersond@duplicatetestcorp.com,Partner Referral,Energy,Hot,813455,2768,GC5000 series,Yes,All,21
+Barbara,Smith_MC2_3,MultiGrouping Company 2,Manager,123 Main St,New York,MA,10001,USA,555-0151,barbara.smithmc@multigroupingcompany.com,Partner Referral,Energy,Hot,21750,2768,GC5000 series,Yes,All,42
+David,Gonzalez_U43,Acme Corp Unique 43,Director,123 Main St,Seattle,TX,10001,USA,555-0199,david.gonzalezu@acmecorpunique.com,Other,Energy,Hot,8695536,2768,GC5000 series,Yes,All,28
+David,Williams_SC7,Smith & Co. LLC No. 7,Specialist,123 Main St,Denver,MA,10001,USA,555-0192,david.williamssc@specialtest.com,Phone Inquiry,Education,Hot,4599840,2768,GC5000 series,Yes,All,17
+Richard,Williams_MC23_3,MultiGrouping Company 23,Manager,123 Main St,San Francisco,CO,10001,USA,555-0197,richard.williamsmc@multigroupingcompany.com,Partner Referral,Manufacturing,Hot,443947,2768,GC5000 series,Yes,All,40
+Jessica,Davis_MC26_2,MultiGrouping Company 26,Manager,123 Main St,Austin,IL,10001,USA,555-0186,jessica.davismc@multigroupingcompany.com,Purchased List,Education,Hot,760988,2768,GC5000 series,Yes,All,33
+Barbara,Thomas_MC10_4,MultiGrouping Company 10,Manager,123 Main St,Seattle,CA,10001,USA,555-0172,barbara.thomasmc@multigroupingcompany.com,Partner Referral,Technology,Hot,2431086,2768,GC5000 series,Yes,All,30
+James,Anderson_U102,Initech Unique 102,Director,123 Main St,Austin,MA,10001,USA,555-0162,james.andersonu@initechunique.com,Purchased List,Education,Hot,4609786,2768,GC5000 series,Yes,All,14
+Sarah,Davis_U139,Initech Unique 139,Director,123 Main St,San Francisco,MA,10001,USA,555-0142,sarah.davisu@initechunique.com,Phone Inquiry,Energy,Hot,6716883,2768,GC5000 series,Yes,All,9
+James,Wilson_D25,Duplicate Test Corp 25,VP,123 Main St,Chicago,WA,10001,USA,555-0147,james.wilsond@duplicatetestcorp.com,Purchased List,Energy,Hot,8218850,2768,GC5000 series,Yes,All,13
+William,Moore_D38,Duplicate Test Corp 38,VP,123 Main St,New York,CA,10001,USA,555-0186,william.moored@duplicatetestcorp.com,Other,Agriculture,Hot,6438992,2768,GC5000 series,Yes,All,9
+David,Davis_MC2_4,MultiGrouping Company 2,Manager,123 Main St,New York,CO,10001,USA,555-0187,david.davismc@multigroupingcompany.com,Purchased List,Agriculture,Hot,9194147,2768,GC5000 series,Yes,All,18
+Sarah,Williams_SC22,Johnson-Meyers (Inc) No. 22,Specialist,123 Main St,Seattle,TX,10001,USA,555-0125,sarah.williamssc@specialtest.com,Partner Referral,Energy,Hot,2540174,2768,GC5000 series,Yes,All,39
+Jessica,Moore_U86,Acme Corp Unique 86,Director,123 Main St,New York,NY,10001,USA,555-0115,jessica.mooreu@acmecorpunique.com,Partner Referral,Agriculture,Hot,699992,2768,GC5000 series,Yes,All,29
+Mary,Williams_U118,Stark Industries Unique 118,Director,123 Main St,San Francisco,IL,10001,USA,555-0113,mary.williamsu@starkindustriesunique.com,Phone Inquiry,Agriculture,Hot,1938437,2768,GC5000 series,Yes,All,12
+Susan,Martin_MC21_5,MultiGrouping Company 21,Manager,123 Main St,Chicago,CO,10001,USA,555-0199,susan.martinmc@multigroupingcompany.com,Other,Technology,Hot,562283,2768,GC5000 series,Yes,All,43
+Thomas,Davis_MC9_4,MultiGrouping Company 9,Manager,123 Main St,Chicago,CA,10001,USA,555-0149,thomas.davismc@multigroupingcompany.com,Other,Agriculture,Hot,4013248,2768,GC5000 series,Yes,All,44
+Robert,Anderson_U20,Globex Unique 20,Director,123 Main St,Miami,CO,10001,USA,555-0181,robert.andersonu@globexunique.com,Purchased List,Finance,Hot,1783867,2768,GC5000 series,Yes,All,26
+Michael,Hernandez_U107,Cyberdyne Systems Unique 107,Director,123 Main St,Austin,MA,10001,USA,555-0178,michael.hernandezu@cyberdynesystemsunique.com,Partner Referral,Agriculture,Hot,200976,2768,GC5000 series,Yes,All,42
+Barbara,Martin_MC5_2,MultiGrouping Company 5,Manager,123 Main St,Austin,NY,10001,USA,555-0179,barbara.martinmc@multigroupingcompany.com,Other,Education,Hot,4003416,2768,GC5000 series,Yes,All,8
+David,Gonzalez_U150,Globex Unique 150,Director,123 Main St,Seattle,IL,10001,USA,555-0125,david.gonzalezu@globexunique.com,Phone Inquiry,Energy,Hot,4781660,2768,GC5000 series,Yes,All,13
+Barbara,Gonzalez_SC27,Johnson-Meyers (Inc) No. 27,Specialist,123 Main St,Boston,MA,10001,USA,555-0127,barbara.gonzalezsc@specialtest.com,Other,Education,Hot,6084292,2768,GC5000 series,Yes,All,38
+Patricia,Taylor_U108,Massive Dynamic Unique 108,Director,123 Main St,Denver,TX,10001,USA,555-0166,patricia.tayloru@massivedynamicunique.com,Purchased List,Agriculture,Hot,426034,2768,GC5000 series,Yes,All,41
+Jennifer,Jones_MC2_2,MultiGrouping Company 2,Manager,123 Main St,Denver,FL,10001,USA,555-0162,jennifer.jonesmc@multigroupingcompany.com,Other,Agriculture,Hot,1327102,2768,GC5000 series,Yes,All,2
+Barbara,Hernandez_MC8_1,MultiGrouping Company 8,Manager,123 Main St,Chicago,NY,10001,USA,555-0199,barbara.hernandezmc@multigroupingcompany.com,Partner Referral,Education,Hot,6077745,2768,GC5000 series,Yes,All,29
+Barbara,Jones_U71,Wayne Enterprises Unique 71,Director,123 Main St,Seattle,MA,10001,USA,555-0138,barbara.jonesu@wayneenterprisesunique.com,Partner Referral,Education,Hot,2815609,2768,GC5000 series,Yes,All,23
+William,Martinez_U11,Pied Piper Unique 11,Director,123 Main St,Chicago,CO,10001,USA,555-0121,william.martinezu@piedpiperunique.com,Other,Education,Hot,9912296,2768,GC5000 series,Yes,All,12
+Jennifer,Martinez_U146,Umbrella Corp Unique 146,Director,123 Main St,San Francisco,TX,10001,USA,555-0143,jennifer.martinezu@umbrellacorpunique.com,Phone Inquiry,Energy,Hot,1937094,2768,GC5000 series,Yes,All,4
+Michael,Taylor_SC11,Smith & Co. LLC No. 11,Specialist,123 Main St,Denver,WA,10001,USA,555-0144,michael.taylorsc@specialtest.com,Phone Inquiry,Healthcare,Hot,414260,2768,GC5000 series,Yes,All,2
+Sarah,Davis_D7,Duplicate Test Corp 7,VP,123 Main St,Denver,CO,10001,USA,555-0186,sarah.davisd@duplicatetestcorp.com,Other,Finance,Hot,7931213,2768,GC5000 series,Yes,All,33
+Linda,Miller_SC8,Smith & Co. LLC No. 8,Specialist,123 Main St,Miami,CO,10001,USA,555-0193,linda.millersc@specialtest.com,Partner Referral,Energy,Hot,6282122,2768,GC5000 series,Yes,All,42
+Jessica,Garcia_D4,Duplicate Test Corp 4,VP,123 Main St,Chicago,NY,10001,USA,555-0199,jessica.garciad@duplicatetestcorp.com,Other,Technology,Hot,2190911,2768,GC5000 series,Yes,All,29
+John,Hernandez_U32,Wayne Enterprises Unique 32,Director,123 Main St,San Francisco,TX,10001,USA,555-0156,john.hernandezu@wayneenterprisesunique.com,Partner Referral,Technology,Hot,1841029,2768,GC5000 series,Yes,All,8
+Michael,Brown_MC13_1,MultiGrouping Company 13,Manager,123 Main St,Chicago,FL,10001,USA,555-0174,michael.brownmc@multigroupingcompany.com,Phone Inquiry,Agriculture,Hot,5872429,2768,GC5000 series,Yes,All,27
+William,Jackson_D49,Duplicate Test Corp 49,VP,123 Main St,Chicago,NY,10001,USA,555-0124,william.jacksond@duplicatetestcorp.com,Other,Manufacturing,Hot,2495195,2768,GC5000 series,Yes,All,44
+Elizabeth,Miller_MC20_3,MultiGrouping Company 20,Manager,123 Main St,Seattle,CA,10001,USA,555-0164,elizabeth.millermc@multigroupingcompany.com,Phone Inquiry,Manufacturing,Hot,9541127,2768,GC5000 series,Yes,All,15
+Robert,Martin_MC1_2,MultiGrouping Company 1,Manager,123 Main St,Boston,MA,10001,USA,555-0113,robert.martinmc@multigroupingcompany.com,Purchased List,Education,Hot,9561396,2768,GC5000 series,Yes,All,21
+Linda,Jones_MC27_3,MultiGrouping Company 27,Manager,123 Main St,Miami,CO,10001,USA,555-0138,linda.jonesmc@multigroupingcompany.com,Web,Education,Hot,2175612,2768,GC5000 series,Yes,All,2
+Jessica,Anderson_MC26_3,MultiGrouping Company 26,Manager,123 Main St,Boston,CA,10001,USA,555-0179,jessica.andersonmc@multigroupingcompany.com,Purchased List,Education,Hot,5590774,2768,GC5000 series,Yes,All,47
+Jennifer,Rodriguez_U131,Pied Piper Unique 131,Director,123 Main St,Denver,IL,10001,USA,555-0169,jennifer.rodriguezu@piedpiperunique.com,Purchased List,Manufacturing,Hot,7083624,2768,GC5000 series,Yes,All,16
+Richard,Brown_MC6_5,MultiGrouping Company 6,Manager,123 Main St,Austin,CA,10001,USA,555-0149,richard.brownmc@multigroupingcompany.com,Partner Referral,Manufacturing,Hot,4472836,2768,GC5000 series,Yes,All,28
+Jessica,Wilson_U114,Initech Unique 114,Director,123 Main St,Chicago,NY,10001,USA,555-0176,jessica.wilsonu@initechunique.com,Web,Education,Hot,4325868,2768,GC5000 series,Yes,All,10
+Barbara,Wilson_U122,Wayne Enterprises Unique 122,Director,123 Main St,Seattle,NY,10001,USA,555-0148,barbara.wilsonu@wayneenterprisesunique.com,Partner Referral,Education,Hot,3346766,2768,GC5000 series,Yes,All,50
+Joseph,Smith_SC9,B&B Hardware No. 9,Specialist,123 Main St,Seattle,CO,10001,USA,555-0197,joseph.smithsc@specialtest.com,Web,Finance,Hot,5557976,2768,GC5000 series,Yes,All,18
+Thomas,Miller_MC23_1,MultiGrouping Company 23,Manager,123 Main St,San Francisco,TX,10001,USA,555-0112,thomas.millermc@multigroupingcompany.com,Partner Referral,Technology,Hot,7391711,2768,GC5000 series,Yes,All,16
+Barbara,Wilson_D11,Duplicate Test Corp 11,VP,123 Main St,Chicago,FL,10001,USA,555-0158,barbara.wilsond@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,7923790,2768,GC5000 series,Yes,All,8
+Patricia,Moore_U27,Hooli Unique 27,Director,123 Main St,Denver,FL,10001,USA,555-0176,patricia.mooreu@hooliunique.com,Phone Inquiry,Healthcare,Hot,1852551,2768,GC5000 series,Yes,All,33
+Karen,Anderson_U13,Initech Unique 13,Director,123 Main St,New York,CA,10001,USA,555-0140,karen.andersonu@initechunique.com,Phone Inquiry,Technology,Hot,4443056,2768,GC5000 series,Yes,All,47
+Mary,Wilson_MC30_4,MultiGrouping Company 30,Manager,123 Main St,Boston,NY,10001,USA,555-0114,mary.wilsonmc@multigroupingcompany.com,Purchased List,Agriculture,Hot,8165977,2768,GC5000 series,Yes,All,4
+John,Miller_U37,Initech Unique 37,Director,123 Main St,Miami,MA,10001,USA,555-0115,john.milleru@initechunique.com,Web,Agriculture,Hot,4639496,2768,GC5000 series,Yes,All,4
+Karen,Moore_U119,Umbrella Corp Unique 119,Director,123 Main St,Boston,CO,10001,USA,555-0123,karen.mooreu@umbrellacorpunique.com,Other,Manufacturing,Hot,3308209,2768,GC5000 series,Yes,All,22
+Linda,Davis_MC19_4,MultiGrouping Company 19,Manager,123 Main St,Seattle,FL,10001,USA,555-0148,linda.davismc@multigroupingcompany.com,Partner Referral,Finance,Hot,5888121,2768,GC5000 series,Yes,All,38
+Michael,Rodriguez_U67,Cyberdyne Systems Unique 67,Director,123 Main St,Austin,CA,10001,USA,555-0189,michael.rodriguezu@cyberdynesystemsunique.com,Web,Agriculture,Hot,6254133,2768,GC5000 series,Yes,All,36
+VarRichard,Garcia_EV1,Variation Corp 1,Title B,123 Main St,New York,IL,10001,USA,555-0163,fixed.variation1@variationcorp.com,Phone Inquiry,Technology,Hot,4698457,2768,GC5000 series,Yes,All,4
+Patricia,Taylor_MC29_2,MultiGrouping Company 29,Manager,123 Main St,Austin,WA,10001,USA,555-0174,patricia.taylormc@multigroupingcompany.com,Phone Inquiry,Finance,Hot,428121,2768,GC5000 series,Yes,All,7
+Patricia,Gonzalez_MC11_2,MultiGrouping Company 11,Manager,123 Main St,Austin,CO,10001,USA,555-0116,patricia.gonzalezmc@multigroupingcompany.com,Partner Referral,Agriculture,Hot,5586228,2768,GC5000 series,Yes,All,14
+Susan,Martin_U63,Massive Dynamic Unique 63,Director,123 Main St,New York,CA,10001,USA,555-0175,susan.martinu@massivedynamicunique.com,Other,Manufacturing,Hot,5602507,2768,GC5000 series,Yes,All,26
+Jennifer,Gonzalez_MC14_1,MultiGrouping Company 14,Manager,123 Main St,San Francisco,IL,10001,USA,555-0177,jennifer.gonzalezmc@multigroupingcompany.com,Purchased List,Education,Hot,9369095,2768,GC5000 series,Yes,All,46
+Patricia,Brown_D40,Duplicate Test Corp 40,VP,123 Main St,Boston,IL,10001,USA,555-0159,patricia.brownd@duplicatetestcorp.com,Web,Finance,Hot,8175117,2768,GC5000 series,Yes,All,18
+Richard,Taylor_U137,Stark Industries Unique 137,Director,123 Main St,Denver,MA,10001,USA,555-0184,richard.tayloru@starkindustriesunique.com,Phone Inquiry,Finance,Hot,7375814,2768,GC5000 series,Yes,All,4
+Karen,Moore_U15,Acme Corp Unique 15,Director,123 Main St,Boston,WA,10001,USA,555-0166,karen.mooreu@acmecorpunique.com,Web,Healthcare,Hot,4968126,2768,GC5000 series,Yes,All,18
+Richard,Davis_D50,Duplicate Test Corp 50,VP,123 Main St,San Francisco,CA,10001,USA,555-0113,richard.davisd@duplicatetestcorp.com,Partner Referral,Education,Hot,932616,2768,GC5000 series,Yes,All,34
+Susan,Garcia_MC22_3,MultiGrouping Company 22,Manager,123 Main St,Seattle,WA,10001,USA,555-0146,susan.garciamc@multigroupingcompany.com,Partner Referral,Education,Hot,1118190,2768,GC5000 series,Yes,All,17
+VarJoseph,Williams_EV6,Variation Corp 6,Title B,123 Main St,Austin,FL,10001,USA,555-0143,fixed.variation6@variationcorp.com,Purchased List,Energy,Hot,3525811,2768,GC5000 series,Yes,All,14
+Jennifer,Martin_D17,Duplicate Test Corp 17,VP,123 Main St,Seattle,NY,10001,USA,555-0172,jennifer.martind@duplicatetestcorp.com,Other,Technology,Hot,228491,2768,GC5000 series,Yes,All,26
+Jennifer,Rodriguez_U68,Cyberdyne Systems Unique 68,Director,123 Main St,Miami,NY,10001,USA,555-0157,jennifer.rodriguezu@cyberdynesystemsunique.com,Other,Education,Hot,6187133,2768,GC5000 series,Yes,All,6
+Joseph,Smith_D33,Duplicate Test Corp 33,VP,123 Main St,Denver,CO,10001,USA,555-0198,joseph.smithd@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,6169434,2768,GC5000 series,Yes,All,8
+Karen,Taylor_U145,Cyberdyne Systems Unique 145,Director,123 Main St,Chicago,NY,10001,USA,555-0164,karen.tayloru@cyberdynesystemsunique.com,Partner Referral,Agriculture,Hot,5903817,2768,GC5000 series,Yes,All,4
+Karen,Williams_D44,Duplicate Test Corp 44,VP,123 Main St,Austin,CA,10001,USA,555-0144,karen.williamsd@duplicatetestcorp.com,Purchased List,Healthcare,Hot,4485035,2768,GC5000 series,Yes,All,18
+David,Wilson_SC23,Smith & Co. LLC No. 23,Specialist,123 Main St,San Francisco,MA,10001,USA,555-0140,david.wilsonsc@specialtest.com,Web,Healthcare,Hot,3919960,2768,GC5000 series,Yes,All,41
+James,Brown_U84,Umbrella Corp Unique 84,Director,123 Main St,New York,NY,10001,USA,555-0188,james.brownu@umbrellacorpunique.com,Web,Education,Hot,5885437,2768,GC5000 series,Yes,All,20
+Susan,Martinez_MC17_2,MultiGrouping Company 17,Manager,123 Main St,Chicago,CA,10001,USA,555-0180,susan.martinezmc@multigroupingcompany.com,Other,Agriculture,Hot,5660795,2768,GC5000 series,Yes,All,20
+Elizabeth,Garcia_U144,Hooli Unique 144,Director,123 Main St,Miami,CA,10001,USA,555-0170,elizabeth.garciau@hooliunique.com,Purchased List,Agriculture,Hot,5387937,2768,GC5000 series,Yes,All,5
+John,Thomas_MC21_1,MultiGrouping Company 21,Manager,123 Main St,Miami,MA,10001,USA,555-0187,john.thomasmc@multigroupingcompany.com,Web,Manufacturing,Hot,8331156,2768,GC5000 series,Yes,All,21
+Barbara,Garcia_MC1_3,MultiGrouping Company 1,Manager,123 Main St,Denver,IL,10001,USA,555-0177,barbara.garciamc@multigroupingcompany.com,Partner Referral,Manufacturing,Hot,1931321,2768,GC5000 series,Yes,All,25
+Linda,Williams_U6,Stark Industries Unique 6,Director,123 Main St,San Francisco,CO,10001,USA,555-0171,linda.williamsu@starkindustriesunique.com,Phone Inquiry,Technology,Hot,1280576,2768,GC5000 series,Yes,All,37
+William,Taylor_MC11_5,MultiGrouping Company 11,Manager,123 Main St,Denver,MA,10001,USA,555-0122,william.taylormc@multigroupingcompany.com,Phone Inquiry,Energy,Hot,285908,2768,GC5000 series,Yes,All,42
+Richard,Anderson_D2,Duplicate Test Corp 2,VP,123 Main St,Miami,MA,10001,USA,555-0164,richard.andersond@duplicatetestcorp.com,Partner Referral,Manufacturing,Hot,4163533,2768,GC5000 series,Yes,All,8
+Thomas,Martinez_U57,Stark Industries Unique 57,Director,123 Main St,Seattle,FL,10001,USA,555-0181,thomas.martinezu@starkindustriesunique.com,Purchased List,Healthcare,Hot,306205,2768,GC5000 series,Yes,All,49
+Robert,Thomas_MC27_4,MultiGrouping Company 27,Manager,123 Main St,San Francisco,WA,10001,USA,555-0173,robert.thomasmc@multigroupingcompany.com,Other,Manufacturing,Hot,7580401,2768,GC5000 series,Yes,All,46
+Charles,Rodriguez_MC7_5,MultiGrouping Company 7,Manager,123 Main St,New York,FL,10001,USA,555-0173,charles.rodriguezmc@multigroupingcompany.com,Purchased List,Energy,Hot,4847265,2768,GC5000 series,Yes,All,33
+Susan,Jackson_MC6_2,MultiGrouping Company 6,Manager,123 Main St,Denver,TX,10001,USA,555-0148,susan.jacksonmc@multigroupingcompany.com,Partner Referral,Finance,Hot,6011269,2768,GC5000 series,Yes,All,41
+Joseph,Wilson_D28,Duplicate Test Corp 28,VP,123 Main St,Miami,CO,10001,USA,555-0110,joseph.wilsond@duplicatetestcorp.com,Partner Referral,Healthcare,Hot,6419579,2768,GC5000 series,Yes,All,3
+Barbara,Jones_U88,Acme Corp Unique 88,Director,123 Main St,New York,CO,10001,USA,555-0143,barbara.jonesu@acmecorpunique.com,Purchased List,Manufacturing,Hot,8883807,2768,GC5000 series,Yes,All,30
+David,Martin_U148,Acme Corp Unique 148,Director,123 Main St,Denver,FL,10001,USA,555-0178,david.martinu@acmecorpunique.com,Purchased List,Agriculture,Hot,7107898,2768,GC5000 series,Yes,All,4
+VarCharles,Thomas_EV8,Variation Corp 8,Title B,123 Main St,New York,TX,10001,USA,555-0130,fixed.variation8@variationcorp.com,Partner Referral,Technology,Hot,9868849,2768,GC5000 series,Yes,All,45
+Patricia,Williams_U44,Acme Corp Unique 44,Director,123 Main St,San Francisco,NY,10001,USA,555-0178,patricia.williamsu@acmecorpunique.com,Partner Referral,Finance,Hot,9332851,2768,GC5000 series,Yes,All,49
+Elizabeth,Miller_MC13_5,MultiGrouping Company 13,Manager,123 Main St,Chicago,NY,10001,USA,555-0113,elizabeth.millermc@multigroupingcompany.com,Web,Education,Hot,9958633,2768,GC5000 series,Yes,All,32
+Susan,Rodriguez_MC21_3,MultiGrouping Company 21,Manager,123 Main St,Miami,CO,10001,USA,555-0114,susan.rodriguezmc@multigroupingcompany.com,Partner Referral,Finance,Hot,6257547,2768,GC5000 series,Yes,All,42
+VarJoseph,Davis_EV3,Variation Corp 3,Title B,123 Main St,Denver,FL,10001,USA,555-0189,fixed.variation3@variationcorp.com,Other,Energy,Hot,3146590,2768,GC5000 series,Yes,All,49
+Jessica,Taylor_SC32,B&B Hardware No. 32,Specialist,123 Main St,Seattle,FL,10001,USA,555-0146,jessica.taylorsc@specialtest.com,Partner Referral,Healthcare,Hot,6007004,2768,GC5000 series,Yes,All,50
+Elizabeth,Miller_U48,Initech Unique 48,Director,123 Main St,Denver,WA,10001,USA,555-0183,elizabeth.milleru@initechunique.com,Phone Inquiry,Agriculture,Hot,7746563,2768,GC5000 series,Yes,All,32
+Richard,Miller_MC16_3,MultiGrouping Company 16,Manager,123 Main St,Miami,IL,10001,USA,555-0145,richard.millermc@multigroupingcompany.com,Purchased List,Technology,Hot,8241014,2768,GC5000 series,Yes,All,48
+Susan,Brown_D26,Duplicate Test Corp 26,VP,123 Main St,Chicago,CA,10001,USA,555-0153,susan.brownd@duplicatetestcorp.com,Partner Referral,Finance,Hot,4831559,2768,GC5000 series,Yes,All,45
+Linda,Jones_U103,Cyberdyne Systems Unique 103,Director,123 Main St,Austin,MA,10001,USA,555-0161,linda.jonesu@cyberdynesystemsunique.com,Partner Referral,Education,Hot,8981207,2768,GC5000 series,Yes,All,44
+Barbara,Taylor_U9,Umbrella Corp Unique 9,Director,123 Main St,New York,TX,10001,USA,555-0130,barbara.tayloru@umbrellacorpunique.com,Purchased List,Energy,Hot,8796871,2768,GC5000 series,Yes,All,45
+Thomas,Davis_D23,Duplicate Test Corp 23,VP,123 Main St,San Francisco,TX,10001,USA,555-0166,thomas.davisd@duplicatetestcorp.com,Partner Referral,Healthcare,Hot,6623771,2768,GC5000 series,Yes,All,17
+William,Hernandez_MC21_4,MultiGrouping Company 21,Manager,123 Main St,Miami,CO,10001,USA,555-0117,william.hernandezmc@multigroupingcompany.com,Other,Finance,Hot,8653274,2768,GC5000 series,Yes,All,48
+Mary,Moore_MC13_2,MultiGrouping Company 13,Manager,123 Main St,Denver,FL,10001,USA,555-0147,mary.mooremc@multigroupingcompany.com,Partner Referral,Manufacturing,Hot,6085042,2768,GC5000 series,Yes,All,12
+Barbara,Lopez_U109,Cyberdyne Systems Unique 109,Director,123 Main St,Miami,TX,10001,USA,555-0180,barbara.lopezu@cyberdynesystemsunique.com,Web,Agriculture,Hot,9920451,2768,GC5000 series,Yes,All,41
+Karen,Moore_U128,Acme Corp Unique 128,Director,123 Main St,Miami,NY,10001,USA,555-0128,karen.mooreu@acmecorpunique.com,Web,Healthcare,Hot,8807975,2768,GC5000 series,Yes,All,41
+Sarah,Gonzalez_U74,Massive Dynamic Unique 74,Director,123 Main St,New York,FL,10001,USA,555-0177,sarah.gonzalezu@massivedynamicunique.com,Partner Referral,Technology,Hot,3186584,2768,GC5000 series,Yes,All,31
+Elizabeth,Thomas_MC30_1,MultiGrouping Company 30,Manager,123 Main St,Miami,FL,10001,USA,555-0132,elizabeth.thomasmc@multigroupingcompany.com,Purchased List,Agriculture,Hot,1395451,2768,GC5000 series,Yes,All,13
+Elizabeth,Moore_D22,Duplicate Test Corp 22,VP,123 Main St,Boston,TX,10001,USA,555-0152,elizabeth.moored@duplicatetestcorp.com,Other,Education,Hot,9904911,2768,GC5000 series,Yes,All,41
+James,Anderson_EV20,Variation Corp 20,Title A,123 Main St,New York,WA,10001,USA,555-0111,fixed.variation20@variationcorp.com,Web,Healthcare,Hot,1010558,2768,GC5000 series,Yes,All,31
+John,Anderson_D5,Duplicate Test Corp 5,VP,123 Main St,Denver,FL,10001,USA,555-0175,john.andersond@duplicatetestcorp.com,Purchased List,Education,Hot,9455619,2768,GC5000 series,Yes,All,3
+Karen,Lopez_MC6_1,MultiGrouping Company 6,Manager,123 Main St,Seattle,WA,10001,USA,555-0197,karen.lopezmc@multigroupingcompany.com,Phone Inquiry,Technology,Hot,9560095,2768,GC5000 series,Yes,All,38
+Susan,Hernandez_D27,Duplicate Test Corp 27,VP,123 Main St,Austin,CA,10001,USA,555-0127,susan.hernandezd@duplicatetestcorp.com,Phone Inquiry,Energy,Hot,7734179,2768,GC5000 series,Yes,All,4
+Karen,Martin_U41,Stark Industries Unique 41,Director,123 Main St,New York,WA,10001,USA,555-0185,karen.martinu@starkindustriesunique.com,Other,Energy,Hot,256597,2768,GC5000 series,Yes,All,40
+Elizabeth,Jackson_SC25,B&B Hardware No. 25,Specialist,123 Main St,New York,TX,10001,USA,555-0165,elizabeth.jacksonsc@specialtest.com,Other,Energy,Hot,9391213,2768,GC5000 series,Yes,All,12
+Karen,Davis_U22,Cyberdyne Systems Unique 22,Director,123 Main St,Denver,NY,10001,USA,555-0196,karen.davisu@cyberdynesystemsunique.com,Web,Education,Hot,9107167,2768,GC5000 series,Yes,All,21
+David,Martinez_U134,Cyberdyne Systems Unique 134,Director,123 Main St,Austin,NY,10001,USA,555-0165,david.martinezu@cyberdynesystemsunique.com,Partner Referral,Healthcare,Hot,8576066,2768,GC5000 series,Yes,All,36
+Patricia,Lopez_MC14_5,MultiGrouping Company 14,Manager,123 Main St,Miami,IL,10001,USA,555-0148,patricia.lopezmc@multigroupingcompany.com,Phone Inquiry,Manufacturing,Hot,1102946,2768,GC5000 series,Yes,All,47
+Linda,Anderson_D45,Duplicate Test Corp 45,VP,123 Main St,Boston,MA,10001,USA,555-0186,linda.andersond@duplicatetestcorp.com,Phone Inquiry,Technology,Hot,1355467,2768,GC5000 series,Yes,All,40
+Jessica,Moore_MC19_2,MultiGrouping Company 19,Manager,123 Main St,Seattle,TX,10001,USA,555-0143,jessica.mooremc@multigroupingcompany.com,Other,Agriculture,Hot,6084760,2768,GC5000 series,Yes,All,20
+Barbara,Davis_U83,Stark Industries Unique 83,Director,123 Main St,Chicago,TX,10001,USA,555-0189,barbara.davisu@starkindustriesunique.com,Purchased List,Agriculture,Hot,4072197,2768,GC5000 series,Yes,All,10
+Richard,Davis_D50,Duplicate Test Corp 50,VP,123 Main St,San Francisco,CA,10001,USA,555-0113,richard.davisd@duplicatetestcorp.com,Partner Referral,Education,Hot,932616,2768,GC5000 series,Yes,All,34
+John,Hernandez_MC29_1,MultiGrouping Company 29,Manager,123 Main St,Seattle,MA,10001,USA,555-0135,john.hernandezmc@multigroupingcompany.com,Partner Referral,Technology,Hot,473052,2768,GC5000 series,Yes,All,15
+Charles,Jones_MC14_4,MultiGrouping Company 14,Manager,123 Main St,Austin,TX,10001,USA,555-0125,charles.jonesmc@multigroupingcompany.com,Phone Inquiry,Energy,Hot,4931082,2768,GC5000 series,Yes,All,3
+John,Lopez_MC3_1,MultiGrouping Company 3,Manager,123 Main St,Miami,WA,10001,USA,555-0134,john.lopezmc@multigroupingcompany.com,Other,Technology,Hot,253386,2768,GC5000 series,Yes,All,22
+Jessica,Anderson_EV25,Variation Corp 25,Title A,123 Main St,Denver,IL,10001,USA,555-0158,fixed.variation25@variationcorp.com,Purchased List,Technology,Hot,3805813,2768,GC5000 series,Yes,All,37
+William,Taylor_D32,Duplicate Test Corp 32,VP,123 Main St,Denver,CO,10001,USA,555-0138,william.taylord@duplicatetestcorp.com,Phone Inquiry,Agriculture,Hot,8853105,2768,GC5000 series,Yes,All,15
+VarJessica,Anderson_EV25,Variation Corp 25,Title B,123 Main St,Boston,FL,10001,USA,555-0171,fixed.variation25@variationcorp.com,Other,Healthcare,Hot,4665602,2768,GC5000 series,Yes,All,24
+Barbara,Martin_U26,Acme Corp Unique 26,Director,123 Main St,Seattle,TX,10001,USA,555-0169,barbara.martinu@acmecorpunique.com,Purchased List,Education,Hot,6540529,2768,GC5000 series,Yes,All,4
+Joseph,Davis_EV3,Variation Corp 3,Title A,123 Main St,San Francisco,WA,10001,USA,555-0122,fixed.variation3@variationcorp.com,Partner Referral,Manufacturing,Hot,2105771,2768,GC5000 series,Yes,All,3
+Joseph,Gonzalez_U77,Massive Dynamic Unique 77,Director,123 Main St,Austin,WA,10001,USA,555-0174,joseph.gonzalezu@massivedynamicunique.com,Purchased List,Finance,Hot,3798058,2768,GC5000 series,Yes,All,38
+VarWilliam,Miller_EV12,Variation Corp 12,Title B,123 Main St,Boston,CA,10001,USA,555-0178,fixed.variation12@variationcorp.com,Web,Finance,Hot,9128411,2768,GC5000 series,Yes,All,4
+Thomas,Rodriguez_U133,Pied Piper Unique 133,Director,123 Main St,Boston,NY,10001,USA,555-0152,thomas.rodriguezu@piedpiperunique.com,Phone Inquiry,Education,Hot,7806811,2768,GC5000 series,Yes,All,45
+Linda,Johnson_MC25_4,MultiGrouping Company 25,Manager,123 Main St,San Francisco,IL,10001,USA,555-0185,linda.johnsonmc@multigroupingcompany.com,Phone Inquiry,Education,Hot,1403017,2768,GC5000 series,Yes,All,39
+Linda,Lopez_U52,Initech Unique 52,Director,123 Main St,Denver,CO,10001,USA,555-0119,linda.lopezu@initechunique.com,Web,Agriculture,Hot,7445969,2768,GC5000 series,Yes,All,12
+Thomas,Williams_U54,Initech Unique 54,Director,123 Main St,Seattle,TX,10001,USA,555-0122,thomas.williamsu@initechunique.com,Partner Referral,Energy,Hot,9954753,2768,GC5000 series,Yes,All,27
+Jennifer,Jones_D1,Duplicate Test Corp 1,VP,123 Main St,Seattle,MA,10001,USA,555-0131,jennifer.jonesd@duplicatetestcorp.com,Purchased List,Energy,Hot,5539961,2768,GC5000 series,Yes,All,5
+Robert,Anderson_EV24,Variation Corp 24,Title A,123 Main St,Denver,MA,10001,USA,555-0194,fixed.variation24@variationcorp.com,Web,Energy,Hot,2594972,2768,GC5000 series,Yes,All,9
+Susan,Johnson_MC29_4,MultiGrouping Company 29,Manager,123 Main St,Austin,NY,10001,USA,555-0140,susan.johnsonmc@multigroupingcompany.com,Web,Energy,Hot,1895725,2768,GC5000 series,Yes,All,10
+John,Hernandez_SC49,Smith & Co. LLC No. 49,Specialist,123 Main St,Miami,WA,10001,USA,555-0145,john.hernandezsc@specialtest.com,Purchased List,Technology,Hot,1927094,2768,GC5000 series,Yes,All,45
+David,Davis_U3,Pied Piper Unique 3,Director,123 Main St,Seattle,TX,10001,USA,555-0170,david.davisu@piedpiperunique.com,Other,Technology,Hot,2333868,2768,GC5000 series,Yes,All,19
+Richard,Martinez_MC18_2,MultiGrouping Company 18,Manager,123 Main St,Miami,WA,10001,USA,555-0198,richard.martinezmc@multigroupingcompany.com,Phone Inquiry,Education,Hot,2814825,2768,GC5000 series,Yes,All,17
+Patricia,Moore_U10,Initech Unique 10,Director,123 Main St,Boston,NY,10001,USA,555-0161,patricia.mooreu@initechunique.com,Web,Technology,Hot,8050453,2768,GC5000 series,Yes,All,50
+Richard,Garcia_EV1,Variation Corp 1,Title A,123 Main St,Austin,NY,10001,USA,555-0177,fixed.variation1@variationcorp.com,Partner Referral,Finance,Hot,7221339,2768,GC5000 series,Yes,All,5
+Charles,Moore_D35,Duplicate Test Corp 35,VP,123 Main St,San Francisco,NY,10001,USA,555-0142,charles.moored@duplicatetestcorp.com,Web,Education,Hot,1692374,2768,GC5000 series,Yes,All,10
+VarElizabeth,Brown_EV10,Variation Corp 10,Title B,123 Main St,Seattle,WA,10001,USA,555-0145,fixed.variation10@variationcorp.com,Partner Referral,Energy,Hot,6883236,2768,GC5000 series,Yes,All,41
+Elizabeth,Johnson_EV13,Variation Corp 13,Title A,123 Main St,San Francisco,WA,10001,USA,555-0176,fixed.variation13@variationcorp.com,Other,Manufacturing,Hot,1655656,2768,GC5000 series,Yes,All,32
+Mary,Gonzalez_U8,Stark Industries Unique 8,Director,123 Main St,San Francisco,IL,10001,USA,555-0153,mary.gonzalezu@starkindustriesunique.com,Web,Finance,Hot,928962,2768,GC5000 series,Yes,All,47
+Sarah,Miller_MC12_2,MultiGrouping Company 12,Manager,123 Main St,Chicago,CO,10001,USA,555-0163,sarah.millermc@multigroupingcompany.com,Web,Agriculture,Hot,6657226,2768,GC5000 series,Yes,All,6
+VarJames,Anderson_EV20,Variation Corp 20,Title B,123 Main St,Austin,NY,10001,USA,555-0173,fixed.variation20@variationcorp.com,Other,Healthcare,Hot,3500578,2768,GC5000 series,Yes,All,40
+Michael,Garcia_SC43,Smith & Co. LLC No. 43,Specialist,123 Main St,New York,IL,10001,USA,555-0113,michael.garciasc@specialtest.com,Partner Referral,Education,Hot,9024535,2768,GC5000 series,Yes,All,7
+Sarah,Rodriguez_MC11_1,MultiGrouping Company 11,Manager,123 Main St,Boston,TX,10001,USA,555-0146,sarah.rodriguezmc@multigroupingcompany.com,Phone Inquiry,Technology,Hot,9548491,2768,GC5000 series,Yes,All,12
+Charles,Rodriguez_D24,Duplicate Test Corp 24,VP,123 Main St,San Francisco,CO,10001,USA,555-0159,charles.rodriguezd@duplicatetestcorp.com,Partner Referral,Finance,Hot,4719178,2768,GC5000 series,Yes,All,1
+Mary,Jones_U135,Wayne Enterprises Unique 135,Director,123 Main St,Chicago,TX,10001,USA,555-0192,mary.jonesu@wayneenterprisesunique.com,Other,Agriculture,Hot,8954562,2768,GC5000 series,Yes,All,11
+Susan,Jones_D9,Duplicate Test Corp 9,VP,123 Main St,Austin,CA,10001,USA,555-0120,susan.jonesd@duplicatetestcorp.com,Phone Inquiry,Energy,Hot,741364,2768,GC5000 series,Yes,All,2
+Linda,Anderson_U106,Globex Unique 106,Director,123 Main St,Miami,TX,10001,USA,555-0164,linda.andersonu@globexunique.com,Phone Inquiry,Healthcare,Hot,5426940,2768,GC5000 series,Yes,All,31
+VarThomas,Lopez_EV16,Variation Corp 16,Title B,123 Main St,Austin,CA,10001,USA,555-0127,fixed.variation16@variationcorp.com,Phone Inquiry,Finance,Hot,5685953,2768,GC5000 series,Yes,All,26
+William,Anderson_U93,Acme Corp Unique 93,Director,123 Main St,New York,NY,10001,USA,555-0137,william.andersonu@acmecorpunique.com,Phone Inquiry,Finance,Hot,9919707,2768,GC5000 series,Yes,All,9
+Susan,Martin_SC6,O'Reilly Auto No. 6,Specialist,123 Main St,Denver,IL,10001,USA,555-0121,susan.martinsc@specialtest.com,Other,Agriculture,Hot,3232765,2768,GC5000 series,Yes,All,45
+Charles,Taylor_D37,Duplicate Test Corp 37,VP,123 Main St,New York,TX,10001,USA,555-0144,charles.taylord@duplicatetestcorp.com,Web,Finance,Hot,5256926,2768,GC5000 series,Yes,All,19
+Patricia,Garcia_MC5_3,MultiGrouping Company 5,Manager,123 Main St,New York,MA,10001,USA,555-0150,patricia.garciamc@multigroupingcompany.com,Web,Education,Hot,2622007,2768,GC5000 series,Yes,All,30
+Elizabeth,Brown_EV7,Variation Corp 7,Title A,123 Main St,Miami,WA,10001,USA,555-0162,fixed.variation7@variationcorp.com,Partner Referral,Energy,Hot,4967179,2768,GC5000 series,Yes,All,24
+Karen,Brown_U58,Umbrella Corp Unique 58,Director,123 Main St,New York,MA,10001,USA,555-0137,karen.brownu@umbrellacorpunique.com,Phone Inquiry,Agriculture,Hot,9480431,2768,GC5000 series,Yes,All,3
+Linda,Jackson_SC47,Johnson-Meyers (Inc) No. 47,Specialist,123 Main St,Miami,TX,10001,USA,555-0181,linda.jacksonsc@specialtest.com,Other,Education,Hot,8430620,2768,GC5000 series,Yes,All,48
+David,Martinez_MC8_2,MultiGrouping Company 8,Manager,123 Main St,San Francisco,MA,10001,USA,555-0146,david.martinezmc@multigroupingcompany.com,Other,Education,Hot,1457873,2768,GC5000 series,Yes,All,14
+Patricia,Thomas_MC4_4,MultiGrouping Company 4,Manager,123 Main St,Seattle,FL,10001,USA,555-0195,patricia.thomasmc@multigroupingcompany.com,Purchased List,Technology,Hot,1103429,2768,GC5000 series,Yes,All,46
+Michael,Brown_U72,Massive Dynamic Unique 72,Director,123 Main St,Denver,TX,10001,USA,555-0180,michael.brownu@massivedynamicunique.com,Phone Inquiry,Education,Hot,9979159,2768,GC5000 series,Yes,All,21
+William,Martinez_U33,Hooli Unique 33,Director,123 Main St,Denver,FL,10001,USA,555-0123,william.martinezu@hooliunique.com,Other,Manufacturing,Hot,2032385,2768,GC5000 series,Yes,All,21
+Joseph,Lopez_SC1,O'Reilly Auto No. 1,Specialist,123 Main St,Denver,CA,10001,USA,555-0113,joseph.lopezsc@specialtest.com,Other,Energy,Hot,2811250,2768,GC5000 series,Yes,All,17
+William,Hernandez_SC14,B&B Hardware No. 14,Specialist,123 Main St,Boston,NY,10001,USA,555-0141,william.hernandezsc@specialtest.com,Purchased List,Agriculture,Hot,7158577,2768,GC5000 series,Yes,All,26
+Sarah,Miller_MC29_5,MultiGrouping Company 29,Manager,123 Main St,New York,MA,10001,USA,555-0159,sarah.millermc@multigroupingcompany.com,Partner Referral,Energy,Hot,8697550,2768,GC5000 series,Yes,All,34
+James,Thomas_MC3_2,MultiGrouping Company 3,Manager,123 Main St,Denver,MA,10001,USA,555-0165,james.thomasmc@multigroupingcompany.com,Other,Finance,Hot,4192061,2768,GC5000 series,Yes,All,23
+Jennifer,Jones_D36,Duplicate Test Corp 36,VP,123 Main St,San Francisco,FL,10001,USA,555-0190,jennifer.jonesd@duplicatetestcorp.com,Other,Manufacturing,Hot,9041563,2768,GC5000 series,Yes,All,11
+Mary,Johnson_SC12,O'Reilly Auto No. 12,Specialist,123 Main St,New York,CO,10001,USA,555-0154,mary.johnsonsc@specialtest.com,Purchased List,Finance,Hot,4336268,2768,GC5000 series,Yes,All,16
+Jessica,Johnson_MC30_3,MultiGrouping Company 30,Manager,123 Main St,Chicago,MA,10001,USA,555-0161,jessica.johnsonmc@multigroupingcompany.com,Purchased List,Energy,Hot,618697,2768,GC5000 series,Yes,All,47
+Barbara,Rodriguez_MC20_1,MultiGrouping Company 20,Manager,123 Main St,New York,WA,10001,USA,555-0180,barbara.rodriguezmc@multigroupingcompany.com,Other,Technology,Hot,2191916,2768,GC5000 series,Yes,All,32
+VarPatricia,Miller_EV15,Variation Corp 15,Title B,123 Main St,Boston,WA,10001,USA,555-0159,fixed.variation15@variationcorp.com,Phone Inquiry,Manufacturing,Hot,8204675,2768,GC5000 series,Yes,All,19
+Linda,Lopez_U101,Stark Industries Unique 101,Director,123 Main St,Chicago,MA,10001,USA,555-0182,linda.lopezu@starkindustriesunique.com,Partner Referral,Finance,Hot,6498092,2768,GC5000 series,Yes,All,32
+William,Lopez_U91,Pied Piper Unique 91,Director,123 Main St,Austin,MA,10001,USA,555-0174,william.lopezu@piedpiperunique.com,Web,Manufacturing,Hot,4414710,2768,GC5000 series,Yes,All,30
+Linda,Williams_U149,Initech Unique 149,Director,123 Main St,Austin,CA,10001,USA,555-0144,linda.williamsu@initechunique.com,Phone Inquiry,Agriculture,Hot,4542340,2768,GC5000 series,Yes,All,11
+John,Johnson_MC5_5,MultiGrouping Company 5,Manager,123 Main St,Austin,CO,10001,USA,555-0171,john.johnsonmc@multigroupingcompany.com,Phone Inquiry,Finance,Hot,3725086,2768,GC5000 series,Yes,All,19
+VarRobert,Anderson_EV24,Variation Corp 24,Title B,123 Main St,Denver,NY,10001,USA,555-0116,fixed.variation24@variationcorp.com,Partner Referral,Healthcare,Hot,7425362,2768,GC5000 series,Yes,All,40
+Richard,Hernandez_EV5,Variation Corp 5,Title A,123 Main St,Seattle,CA,10001,USA,555-0116,fixed.variation5@variationcorp.com,Other,Energy,Hot,4844534,2768,GC5000 series,Yes,All,38
+Mary,Smith_U116,Umbrella Corp Unique 116,Director,123 Main St,Boston,NY,10001,USA,555-0128,mary.smithu@umbrellacorpunique.com,Partner Referral,Energy,Hot,8305465,2768,GC5000 series,Yes,All,14
+William,Johnson_MC18_4,MultiGrouping Company 18,Manager,123 Main St,San Francisco,FL,10001,USA,555-0111,william.johnsonmc@multigroupingcompany.com,Purchased List,Agriculture,Hot,591844,2768,GC5000 series,Yes,All,38
+Robert,Lopez_D34,Duplicate Test Corp 34,VP,123 Main St,Miami,CA,10001,USA,555-0116,robert.lopezd@duplicatetestcorp.com,Purchased List,Technology,Hot,1683549,2768,GC5000 series,Yes,All,20
+Sarah,Brown_D13,Duplicate Test Corp 13,VP,123 Main St,Austin,WA,10001,USA,555-0122,sarah.brownd@duplicatetestcorp.com,Web,Energy,Hot,9165401,2768,GC5000 series,Yes,All,36
+Karen,Taylor_D42,Duplicate Test Corp 42,VP,123 Main St,Austin,CA,10001,USA,555-0163,karen.taylord@duplicatetestcorp.com,Other,Manufacturing,Hot,8548088,2768,GC5000 series,Yes,All,7
+Richard,Hernandez_MC22_5,MultiGrouping Company 22,Manager,123 Main St,Miami,MA,10001,USA,555-0139,richard.hernandezmc@multigroupingcompany.com,Other,Education,Hot,9356775,2768,GC5000 series,Yes,All,33
+Charles,Rodriguez_D24,Duplicate Test Corp 24,VP,123 Main St,San Francisco,CO,10001,USA,555-0159,charles.rodriguezd@duplicatetestcorp.com,Partner Referral,Finance,Hot,4719178,2768,GC5000 series,Yes,All,1
+Elizabeth,Rodriguez_MC25_2,MultiGrouping Company 25,Manager,123 Main St,Denver,MA,10001,USA,555-0188,elizabeth.rodriguezmc@multigroupingcompany.com,Purchased List,Healthcare,Hot,4568803,2768,GC5000 series,Yes,All,43
+David,Martin_D46,Duplicate Test Corp 46,VP,123 Main St,Seattle,NY,10001,USA,555-0112,david.martind@duplicatetestcorp.com,Other,Manufacturing,Hot,6791520,2768,GC5000 series,Yes,All,5
+Susan,Davis_D21,Duplicate Test Corp 21,VP,123 Main St,San Francisco,CA,10001,USA,555-0149,susan.davisd@duplicatetestcorp.com,Phone Inquiry,Energy,Hot,1207728,2768,GC5000 series,Yes,All,30
+James,Moore_MC17_5,MultiGrouping Company 17,Manager,123 Main St,San Francisco,IL,10001,USA,555-0161,james.mooremc@multigroupingcompany.com,Web,Manufacturing,Hot,1217553,2768,GC5000 series,Yes,All,11
+David,Jackson_MC15_1,MultiGrouping Company 15,Manager,123 Main St,San Francisco,TX,10001,USA,555-0125,david.jacksonmc@multigroupingcompany.com,Web,Finance,Hot,9813877,2768,GC5000 series,Yes,All,18
+Joseph,Martinez_U112,Cyberdyne Systems Unique 112,Director,123 Main St,San Francisco,MA,10001,USA,555-0136,joseph.martinezu@cyberdynesystemsunique.com,Phone Inquiry,Technology,Hot,2164055,2768,GC5000 series,Yes,All,39
+Charles,Martin_SC31,Johnson-Meyers (Inc) No. 31,Specialist,123 Main St,Austin,CO,10001,USA,555-0129,charles.martinsc@specialtest.com,Other,Finance,Hot,1116102,2768,GC5000 series,Yes,All,20
+Karen,Hernandez_SC13,Smith & Co. LLC No. 13,Specialist,123 Main St,New York,MA,10001,USA,555-0186,karen.hernandezsc@specialtest.com,Web,Healthcare,Hot,4770424,2768,GC5000 series,Yes,All,26
+Karen,Williams_D44,Duplicate Test Corp 44,VP,123 Main St,Austin,CA,10001,USA,555-0144,karen.williamsd@duplicatetestcorp.com,Purchased List,Healthcare,Hot,4485035,2768,GC5000 series,Yes,All,18
+Linda,Martin_EV14,Variation Corp 14,Title A,123 Main St,New York,CO,10001,USA,555-0196,fixed.variation14@variationcorp.com,Partner Referral,Manufacturing,Hot,508624,2768,GC5000 series,Yes,All,3
+Sarah,Davis_D7,Duplicate Test Corp 7,VP,123 Main St,Denver,CO,10001,USA,555-0186,sarah.davisd@duplicatetestcorp.com,Other,Finance,Hot,7931213,2768,GC5000 series,Yes,All,33
+Thomas,Taylor_MC16_1,MultiGrouping Company 16,Manager,123 Main St,New York,IL,10001,USA,555-0171,thomas.taylormc@multigroupingcompany.com,Other,Manufacturing,Hot,1132146,2768,GC5000 series,Yes,All,36
+Jennifer,Davis_SC15,B&B Hardware No. 15,Specialist,123 Main St,Denver,NY,10001,USA,555-0152,jennifer.davissc@specialtest.com,Other,Finance,Hot,5510084,2768,GC5000 series,Yes,All,39
+Thomas,Martin_U85,Hooli Unique 85,Director,123 Main St,Denver,FL,10001,USA,555-0180,thomas.martinu@hooliunique.com,Other,Manufacturing,Hot,6906430,2768,GC5000 series,Yes,All,4
+Elizabeth,Miller_MC4_5,MultiGrouping Company 4,Manager,123 Main St,New York,WA,10001,USA,555-0110,elizabeth.millermc@multigroupingcompany.com,Partner Referral,Finance,Hot,2532451,2768,GC5000 series,Yes,All,7
+Elizabeth,Gonzalez_D19,Duplicate Test Corp 19,VP,123 Main St,Miami,TX,10001,USA,555-0116,elizabeth.gonzalezd@duplicatetestcorp.com,Web,Energy,Hot,1658595,2768,GC5000 series,Yes,All,42
+William,Johnson_SC34,B&B Hardware No. 34,Specialist,123 Main St,Chicago,WA,10001,USA,555-0166,william.johnsonsc@specialtest.com,Phone Inquiry,Agriculture,Hot,5559936,2768,GC5000 series,Yes,All,22
+Barbara,Smith_U16,Globex Unique 16,Director,123 Main St,Miami,CA,10001,USA,555-0165,barbara.smithu@globexunique.com,Other,Healthcare,Hot,8649457,2768,GC5000 series,Yes,All,35
+Susan,Garcia_MC13_4,MultiGrouping Company 13,Manager,123 Main St,New York,IL,10001,USA,555-0175,susan.garciamc@multigroupingcompany.com,Phone Inquiry,Technology,Hot,1670989,2768,GC5000 series,Yes,All,10
+Elizabeth,Gonzalez_D19,Duplicate Test Corp 19,VP,123 Main St,Miami,TX,10001,USA,555-0116,elizabeth.gonzalezd@duplicatetestcorp.com,Web,Energy,Hot,1658595,2768,GC5000 series,Yes,All,42
+Mary,Smith_U29,Initech Unique 29,Director,123 Main St,Austin,MA,10001,USA,555-0186,mary.smithu@initechunique.com,Web,Manufacturing,Hot,8999470,2768,GC5000 series,Yes,All,10
+Jennifer,Lopez_MC15_4,MultiGrouping Company 15,Manager,123 Main St,New York,WA,10001,USA,555-0143,jennifer.lopezmc@multigroupingcompany.com,Purchased List,Healthcare,Hot,328134,2768,GC5000 series,Yes,All,38
+Karen,Taylor_D42,Duplicate Test Corp 42,VP,123 Main St,Austin,CA,10001,USA,555-0163,karen.taylord@duplicatetestcorp.com,Other,Manufacturing,Hot,8548088,2768,GC5000 series,Yes,All,7
+Elizabeth,Gonzalez_U30,Initech Unique 30,Director,123 Main St,New York,IL,10001,USA,555-0198,elizabeth.gonzalezu@initechunique.com,Phone Inquiry,Education,Hot,4543893,2768,GC5000 series,Yes,All,42
+Barbara,Smith_MC18_3,MultiGrouping Company 18,Manager,123 Main St,Seattle,IL,10001,USA,555-0143,barbara.smithmc@multigroupingcompany.com,Purchased List,Healthcare,Hot,1631537,2768,GC5000 series,Yes,All,39
+Richard,Wilson_MC6_4,MultiGrouping Company 6,Manager,123 Main St,Austin,IL,10001,USA,555-0124,richard.wilsonmc@multigroupingcompany.com,Web,Healthcare,Hot,4382144,2768,GC5000 series,Yes,All,48
+John,Martinez_SC46,B&B Hardware No. 46,Specialist,123 Main St,Miami,NY,10001,USA,555-0145,john.martinezsc@specialtest.com,Partner Referral,Education,Hot,9761833,2768,GC5000 series,Yes,All,8
+Patricia,Miller_MC5_1,MultiGrouping Company 5,Manager,123 Main St,Boston,MA,10001,USA,555-0138,patricia.millermc@multigroupingcompany.com,Purchased List,Finance,Hot,59840,2768,GC5000 series,Yes,All,24
+Robert,Wilson_U132,Cyberdyne Systems Unique 132,Director,123 Main St,Chicago,WA,10001,USA,555-0181,robert.wilsonu@cyberdynesystemsunique.com,Purchased List,Technology,Hot,2984976,2768,GC5000 series,Yes,All,2
+Michael,Thomas_U129,Acme Corp Unique 129,Director,123 Main St,New York,WA,10001,USA,555-0144,michael.thomasu@acmecorpunique.com,Other,Healthcare,Hot,8952773,2768,GC5000 series,Yes,All,10
+VarLinda,Thomas_EV9,Variation Corp 9,Title B,123 Main St,Chicago,MA,10001,USA,555-0172,fixed.variation9@variationcorp.com,Other,Education,Hot,4476869,2768,GC5000 series,Yes,All,37
+James,Wilson_D25,Duplicate Test Corp 25,VP,123 Main St,Chicago,WA,10001,USA,555-0147,james.wilsond@duplicatetestcorp.com,Purchased List,Energy,Hot,8218850,2768,GC5000 series,Yes,All,13
+John,Martin_MC26_1,MultiGrouping Company 26,Manager,123 Main St,Miami,CA,10001,USA,555-0155,john.martinmc@multigroupingcompany.com,Phone Inquiry,Finance,Hot,384000,2768,GC5000 series,Yes,All,16
+Robert,Lopez_D29,Duplicate Test Corp 29,VP,123 Main St,Chicago,IL,10001,USA,555-0141,robert.lopezd@duplicatetestcorp.com,Other,Energy,Hot,3463845,2768,GC5000 series,Yes,All,33
+Michael,Thomas_MC22_2,MultiGrouping Company 22,Manager,123 Main St,New York,CO,10001,USA,555-0134,michael.thomasmc@multigroupingcompany.com,Phone Inquiry,Manufacturing,Hot,2324509,2768,GC5000 series,Yes,All,3
+Robert,Thomas_D39,Duplicate Test Corp 39,VP,123 Main St,Denver,NY,10001,USA,555-0137,robert.thomasd@duplicatetestcorp.com,Purchased List,Manufacturing,Hot,3366804,2768,GC5000 series,Yes,All,32
+James,Lopez_D48,Duplicate Test Corp 48,VP,123 Main St,Boston,CA,10001,USA,555-0116,james.lopezd@duplicatetestcorp.com,Phone Inquiry,Finance,Hot,6824173,2768,GC5000 series,Yes,All,3
+Linda,Miller_U136,Cyberdyne Systems Unique 136,Director,123 Main St,San Francisco,FL,10001,USA,555-0174,linda.milleru@cyberdynesystemsunique.com,Purchased List,Education,Hot,547200,2768,GC5000 series,Yes,All,8
+John,Smith_MC10_3,MultiGrouping Company 10,Manager,123 Main St,Austin,IL,10001,USA,555-0146,john.smithmc@multigroupingcompany.com,Other,Education,Hot,8268353,2768,GC5000 series,Yes,All,25
+Sarah,Martinez_U49,Stark Industries Unique 49,Director,123 Main St,New York,TX,10001,USA,555-0183,sarah.martinezu@starkindustriesunique.com,Partner Referral,Finance,Hot,9616332,2768,GC5000 series,Yes,All,28
+Barbara,Garcia_U61,Stark Industries Unique 61,Director,123 Main St,Denver,TX,10001,USA,555-0193,barbara.garciau@starkindustriesunique.com,Purchased List,Energy,Hot,1717669,2768,GC5000 series,Yes,All,25
+Sarah,Gonzalez_D43,Duplicate Test Corp 43,VP,123 Main St,San Francisco,FL,10001,USA,555-0114,sarah.gonzalezd@duplicatetestcorp.com,Other,Finance,Hot,7117057,2768,GC5000 series,Yes,All,49
